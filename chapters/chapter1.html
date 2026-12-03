@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Grade 12 Physics - Chapter 1: Rotational Motion</title>
+    <title>Grade 12 Physics - Chapter 2: Forces in Circular Motion</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Three.js for 3D Rotational & Circular Motion Simulations -->
+    <!-- Three.js for 3D Circular Motion & Forces Simulations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
     <!-- KaTeX for Mathematical Equations -->
@@ -82,7 +82,7 @@
             border: 1px solid rgba(255, 255, 255, 0.16);
         }
 
-        /* 3D Viewer Floating Overlay UI (Matching Chemistry Template) */
+        /* 3D Viewer Floating Overlay UI */
         .v3d-ui {
             position: absolute;
             inset: 0;
@@ -189,11 +189,11 @@
     <header class="lg:hidden sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 px-4 py-3 flex items-center justify-between shadow-sm">
         <div class="flex items-center gap-2.5">
             <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-700 flex items-center justify-center text-white font-bold shadow">
-                Ch1
+                Ch2
             </div>
             <div>
                 <h1 class="text-sm font-bold text-slate-900 leading-tight">Grade 12 Physics</h1>
-                <p class="text-xs text-slate-500">Chapter 1: Rotational Motion</p>
+                <p class="text-xs text-slate-500">Chapter 2: Forces in Circular Motion</p>
             </div>
         </div>
         <button id="mobile-menu-btn" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition" aria-label="Open Navigation">
@@ -222,14 +222,14 @@
                         </svg>
                     </button>
                 </div>
-                <h2 class="mt-3 text-lg font-bold tracking-tight leading-snug">Chapter 1: Rotational Motion</h2>
-                <p class="mt-1 text-xs text-indigo-200/85">Angular Kinematics, Linear Relations, Centripetal Acceleration & 3D Labs</p>
+                <h2 class="mt-3 text-lg font-bold tracking-tight leading-snug">Chapter 2: Forces in Circular Motion</h2>
+                <p class="mt-1 text-xs text-indigo-200/85">Centripetal Force, Banking of Roads, Vertical Circle & Centrifugal Devices</p>
 
                 <!-- Cross-Chapter Page Navigation Bar (Chapters 1 - 13) -->
                 <div class="mt-4 pt-3 border-t border-white/15 grid grid-cols-5 gap-1.5">
                     <a href="../index.html" class="text-center py-1.5 px-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold text-white transition" title="Home">🏠</a>
-                    <a href="chapter1.html" class="text-center py-1.5 px-1 rounded-lg bg-indigo-500 text-xs font-semibold text-white shadow-xs">Ch 1</a>
-                    <a href="chapter2.html" class="text-center py-1.5 px-1 rounded-lg bg-white/10 hover:bg-white/25 text-xs font-semibold text-white transition">Ch 2</a>
+                    <a href="chapter1.html" class="text-center py-1.5 px-1 rounded-lg bg-white/10 hover:bg-white/25 text-xs font-semibold text-white transition">Ch 1</a>
+                    <a href="chapter2.html" class="text-center py-1.5 px-1 rounded-lg bg-indigo-500 text-xs font-semibold text-white shadow-xs">Ch 2</a>
                     <a href="chapter3.html" class="text-center py-1.5 px-1 rounded-lg bg-white/10 hover:bg-white/25 text-xs font-semibold text-white transition">Ch 3</a>
                     <a href="chapter4.html" class="text-center py-1.5 px-1 rounded-lg bg-white/10 hover:bg-white/25 text-xs font-semibold text-white transition">Ch 4</a>
                     <a href="chapter5.html" class="text-center py-1.5 px-1 rounded-lg bg-white/10 hover:bg-white/25 text-xs font-semibold text-white transition">Ch 5</a>
@@ -247,45 +247,45 @@
             <!-- Navigation List (5 Sections) -->
             <div class="flex-1 overflow-y-auto p-4 space-y-2">
                 <div class="px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-slate-400">
-                    Chapter 1 လေ့လာရန် အပိုင်းများ (5 ခု)
+                    Chapter 2 လေ့လာရန် အပိုင်းများ (5 ခု)
                 </div>
 
                 <button onclick="selectArticle('overview')" id="nav-overview" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
                     <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">📐</span>
                     <div>
                         <div class="font-bold text-sm leading-snug">Master Formula Table & Overview</div>
-                        <div class="text-xs opacity-80 mt-0.5">လည်ပတ်ရွေ့လျားမှု ပုံသေနည်းဇယားချုပ် & အခန်းမိတ်ဆက်</div>
+                        <div class="text-xs opacity-80 mt-0.5">စက်ဝိုင်းပတ်ရွေ့လျားမှု အားများ ပုံသေနည်းဇယားချုပ်</div>
                     </div>
                 </button>
 
-                <button onclick="selectArticle('1.1')" id="nav-1.1" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
-                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">1.1</span>
+                <button onclick="selectArticle('2.1')" id="nav-2.1" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
+                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">2.1</span>
                     <div>
-                        <div class="font-bold text-sm leading-snug">Constant Angular Acceleration</div>
-                        <div class="text-xs opacity-80 mt-0.5">ကိန်းသေ ထောင့်ပြောင်းနှုန်းအရှိန် & 3D Rigid Body</div>
+                        <div class="font-bold text-sm leading-snug">Forces Causing Centripetal Accel</div>
+                        <div class="text-xs opacity-80 mt-0.5">ဗဟိုချဉ်းအား (Fc) ဖြစ်ပေါ်စေသော အား (၆) မျိုး (3D)</div>
                     </div>
                 </button>
 
-                <button onclick="selectArticle('1.2')" id="nav-1.2" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
-                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">1.2</span>
+                <button onclick="selectArticle('banking')" id="nav-banking" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
+                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">🛣️</span>
                     <div>
-                        <div class="font-bold text-sm leading-snug">Linear & Angular Relations</div>
-                        <div class="text-xs opacity-80 mt-0.5">မျဉ်းဖြောင့်နှင့် ထောင့်ပြောင်းနှုန်း ဆက်သွယ်ချက် (3D)</div>
+                        <div class="font-bold text-sm leading-snug">Banking of Roads & Vertical Circle</div>
+                        <div class="text-xs opacity-80 mt-0.5">လမ်းစောင်းထောင့် ($\tan\theta = v^2/rg$) နှင့် ဒေါင်လိုက်စက်ဝိုင်း (3D)</div>
                     </div>
                 </button>
 
-                <button onclick="selectArticle('1.3')" id="nav-1.3" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
-                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">1.3</span>
+                <button onclick="selectArticle('2.2')" id="nav-2.2" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
+                    <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">2.2</span>
                     <div>
-                        <div class="font-bold text-sm leading-snug">Centripetal Acceleration</div>
-                        <div class="text-xs opacity-80 mt-0.5">ဗဟိုချဉ်းအရှိန်နှင့် ရလဒ်အရှိန် Vectors (3D)</div>
+                        <div class="font-bold text-sm leading-snug">Centripetal vs Centrifugal Force</div>
+                        <div class="text-xs opacity-80 mt-0.5">ဗဟိုခွာအား သဘောတရားနှင့် Centrifuge စက်ကိရိယာများ (3D)</div>
                     </div>
                 </button>
 
                 <button onclick="selectArticle('worked')" id="nav-worked" class="nav-btn w-full text-left p-3.5 rounded-2xl transition-all duration-200 flex items-start gap-3 border border-transparent">
                     <span class="nav-badge shrink-0 w-9 h-9 rounded-xl flex items-center justify-center text-sm font-bold">✍️</span>
                     <div>
-                        <div class="font-bold text-sm leading-snug">Kinematics Solver & Exam Q&A</div>
+                        <div class="font-bold text-sm leading-snug">Circular Force Solver & Exam Q&A</div>
                         <div class="text-xs opacity-80 mt-0.5">တွက်ချက်စက်၊ ပုစ္ဆာအဖြေများနှင့် Self-Check Quiz</div>
                     </div>
                 </button>
@@ -294,8 +294,8 @@
             <!-- Footer Tip -->
             <div class="p-4 border-t border-slate-100 bg-slate-50">
                 <div class="p-3 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-950 flex items-start gap-2.5">
-                    <span class="text-base">⚠️</span>
-                    <span><strong>Formula Erratum:</strong> Resultant acceleration ထောင့်ရှာရာတွင် $\tan\phi = \frac{a_T}{a_c}$ ကိုသာ အသုံးပြုရပါမည် ($\frac{v^2}{rg}$ မဟုတ်ပါ)။</span>
+                    <span class="text-base">💡</span>
+                    <span><strong>Exam Key Fact:</strong> Centrifugal force သည် အားအစစ် (real force) မဟုတ်ဘဲ inertia ကြောင့် ခံစားရသော apparent (fictitious) force သာ ဖြစ်သည်။</span>
                 </div>
             </div>
         </aside>
@@ -354,7 +354,7 @@
 
             const scene = new THREE.Scene();
             const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
-            camera.position.set(0, 3.6, 7.6);
+            camera.position.set(0, 3.8, 7.8);
 
             const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
             renderer.setSize(width, height);
@@ -542,477 +542,538 @@
         }
 
         // ==========================================
-        // 2. SPECIFIC 3D VISUALIZATIONS FOR CHAPTER 1
+        // 2. SPECIFIC 3D VISUALIZATIONS FOR CHAPTER 2
         // ==========================================
 
-        // 3D Viewer 1.1: Rigid Body Rotational Motion vs Circular Orbit
-        function setupSim1() {
+        // 3D Viewer 2.1: Centripetal Force (Fc = mv²/r) & Different Real-World Providers
+        function setupSim2_1() {
             const legend = [
-                { color: '#94a3b8', label: 'Axis' },
-                { color: '#f43f5e', label: 'P₁ (r₁)' },
-                { color: '#22d3ee', label: 'P₂ (r₂)' },
-                { color: '#fbbf24', label: 'Satellite' }
+                { color: '#38bdf8', label: 'F⃗c (Inward)' },
+                { color: '#34d399', label: 'v⃗ (Tangent)' },
+                { color: '#fbbf24', label: 'Mass (m)' }
             ];
 
-            init3DViewer('viewer-1-1', legend, (rootGroup, camera, scene, ui) => {
-                camera.position.set(0, 4.2, 8.0);
+            init3DViewer('viewer-2-1', legend, (rootGroup, camera, scene, ui) => {
+                camera.position.set(0, 4.5, 7.6);
 
                 const grid = new THREE.GridHelper(10, 10, 0x334155, 0x1e293b);
-                grid.position.y = -1.7;
+                grid.position.y = -1.4;
                 rootGroup.add(grid);
 
-                // Group A: Rotational Motion (Rigid Body Disc)
-                const rotGroup = new THREE.Group();
-                rootGroup.add(rotGroup);
-
-                const axisMesh = new THREE.Mesh(
-                    new THREE.CylinderGeometry(0.09, 0.09, 3.6, 16),
-                    new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.6, roughness: 0.3 })
-                );
-                rotGroup.add(axisMesh);
-
-                const discGroup = new THREE.Group();
-                rotGroup.add(discGroup);
-
-                const discMesh = new THREE.Mesh(
-                    new THREE.CylinderGeometry(2.6, 2.6, 0.2, 48),
-                    new THREE.MeshStandardMaterial({ color: 0x4f46e5, transparent: true, opacity: 0.38, roughness: 0.4 })
-                );
-                discGroup.add(discMesh);
-
-                const rimGeom = new THREE.TorusGeometry(2.6, 0.055, 16, 64);
-                rimGeom.rotateX(Math.PI / 2);
-                discGroup.add(new THREE.Mesh(rimGeom, new THREE.MeshStandardMaterial({ color: 0x818cf8 })));
-
-                const spokeGeom = new THREE.BoxGeometry(2.6, 0.06, 0.06);
-                spokeGeom.translate(1.3, 0.12, 0);
-                discGroup.add(new THREE.Mesh(spokeGeom, new THREE.MeshStandardMaterial({ color: 0xfbbf24 })));
-
-                const p1 = new THREE.Mesh(new THREE.SphereGeometry(0.18, 24, 24), new THREE.MeshStandardMaterial({ color: 0xf43f5e }));
-                p1.position.set(1.15, 0.18, 0);
-                discGroup.add(p1);
-
-                const p2 = new THREE.Mesh(new THREE.SphereGeometry(0.18, 24, 24), new THREE.MeshStandardMaterial({ color: 0x22d3ee }));
-                p2.position.set(2.3, 0.18, 0);
-                discGroup.add(p2);
-
-                // Group B: Circular Motion (Orbiting Satellite)
-                const cirGroup = new THREE.Group();
-                cirGroup.visible = false;
-                rootGroup.add(cirGroup);
-
-                const planet = new THREE.Mesh(
-                    new THREE.SphereGeometry(0.75, 32, 32),
-                    new THREE.MeshStandardMaterial({ color: 0x0ea5e9, roughness: 0.4 })
-                );
-                cirGroup.add(planet);
-
-                const orbitRing = new THREE.Mesh(
-                    new THREE.TorusGeometry(2.6, 0.03, 12, 64).rotateX(Math.PI / 2),
-                    new THREE.MeshBasicMaterial({ color: 0x64748b })
-                );
-                cirGroup.add(orbitRing);
-
-                const satelliteHolder = new THREE.Group();
-                cirGroup.add(satelliteHolder);
-                const satellite = new THREE.Mesh(
-                    new THREE.SphereGeometry(0.24, 24, 24),
-                    new THREE.MeshStandardMaterial({ color: 0xfbbf24 })
-                );
-                satellite.position.set(2.6, 0, 0);
-                satelliteHolder.add(satellite);
-
-                // Floating 3D Labels
-                ui.label('Common Axis (ဘုံဝင်ရိုး)', [0, 1.95, 0], '#cbd5e1', rotGroup);
-                ui.label('P₁ (r₁)', [1.15, 0.55, 0], '#fda4af', discGroup);
-                ui.label('P₂ (r₂)', [2.3, 0.55, 0], '#67e8f9', discGroup);
-                ui.label('Central Body', [0, 1.15, 0], '#7dd3fc', cirGroup);
-                ui.label('Satellite (Orbit)', [2.6, 0.55, 0], '#fde047', satelliteHolder);
-
-                let theta = 0, omega = 1.5, alpha = 0.2, paused = false, isRot = true;
-
-                const updateInfo = () => {
-                    const modeTitle = isRot
-                        ? '<b>Rotational Motion (Rigid Body):</b> P₁ နှင့် P₂ နှစ်ခုလုံးသည် ဘုံဝင်ရိုးတစ်ခုတည်းကို ပတ်၍ တူညီသော θ, ω, α တန်ဖိုးများ မျှဝေရွေ့လျားသည်'
-                        : '<b>Circular Motion (Orbit):</b> ဂြိုဟ်တုသည် ပြင်ပဗဟိုချက်တစ်ခုကို စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း လှည့်ပတ်နေသည်';
-                    ui.info(`${modeTitle} — <span style="color:#fde047;font-family:monospace;">θ = ${theta.toFixed(2)} rad | ω = ${omega.toFixed(2)} rad/s | α = ${alpha >= 0 ? '+' : ''}${alpha.toFixed(2)} rad/s²</span>`);
-                };
-                updateInfo();
-
-                const slider = document.getElementById('sim1-alpha-slider');
-                const sliderLabel = document.getElementById('sim1-slider-label');
-                const toggleBtn = document.getElementById('sim1-toggle-btn');
-                const resetBtn = document.getElementById('sim1-reset-btn');
-                const modeRotBtn = document.getElementById('sim1-mode-rot');
-                const modeCirBtn = document.getElementById('sim1-mode-cir');
-
-                slider.addEventListener('input', () => {
-                    alpha = parseFloat(slider.value);
-                    const desc = alpha > 0 ? '(Speeding up)' : alpha < 0 ? '(Slowing down)' : '(Constant ω)';
-                    sliderLabel.textContent = `${alpha >= 0 ? '+' : ''}${alpha.toFixed(2)} rad/s² ${desc}`;
-                    updateInfo();
-                });
-
-                toggleBtn.addEventListener('click', () => {
-                    paused = !paused;
-                    toggleBtn.textContent = paused ? 'Resume' : 'Pause';
-                    toggleBtn.className = paused
-                        ? 'px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition'
-                        : 'px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition';
-                });
-
-                resetBtn.addEventListener('click', () => {
-                    theta = 0;
-                    omega = 1.5;
-                    updateInfo();
-                });
-
-                modeRotBtn.addEventListener('click', () => {
-                    isRot = true;
-                    rotGroup.visible = true;
-                    cirGroup.visible = false;
-                    modeRotBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition';
-                    modeCirBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    updateInfo();
-                });
-
-                modeCirBtn.addEventListener('click', () => {
-                    isRot = false;
-                    rotGroup.visible = false;
-                    cirGroup.visible = true;
-                    modeCirBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white transition';
-                    modeRotBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    updateInfo();
-                });
-
-                return (dt) => {
-                    if (!paused) {
-                        omega += alpha * dt;
-                        omega = Math.max(-8, Math.min(8, omega));
-                        theta += omega * dt;
-                        updateInfo();
-                    }
-                    discGroup.rotation.y = theta;
-                    satelliteHolder.rotation.y = theta;
-                };
-            });
-        }
-
-        // 3D Viewer 1.2: Tangential Vectors (v = r*omega) & Right-Hand Rule (omega, alpha)
-        function setupSim2() {
-            const legend = [
-                { color: '#22d3ee', label: 'ω⃗ (Thumb)' },
-                { color: '#e879f9', label: 'α⃗' },
-                { color: '#34d399', label: 'v⃗ = rω' },
-                { color: '#fbbf24', label: 'a⃗T = rα' }
-            ];
-
-            init3DViewer('viewer-1-2', legend, (rootGroup, camera, scene, ui) => {
-                camera.position.set(0, 4.4, 8.2);
-
-                const platformGroup = new THREE.Group();
-                rootGroup.add(platformGroup);
-
-                const baseDisc = new THREE.Mesh(
-                    new THREE.CylinderGeometry(2.7, 2.7, 0.16, 48),
-                    new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5, metalness: 0.2 })
-                );
-                platformGroup.add(baseDisc);
-
-                [1.1, 2.2].forEach(r => {
-                    const ring = new THREE.Mesh(
-                        new THREE.TorusGeometry(r, 0.025, 12, 64).rotateX(Math.PI / 2),
-                        new THREE.MeshBasicMaterial({ color: 0x475569 })
-                    );
-                    ring.position.y = 0.09;
-                    platformGroup.add(ring);
-                });
-
-                const pt1 = new THREE.Mesh(new THREE.SphereGeometry(0.16, 20, 20), new THREE.MeshStandardMaterial({ color: 0xffffff }));
-                pt1.position.set(1.1, 0.16, 0);
-                platformGroup.add(pt1);
-
-                const pt2 = new THREE.Mesh(new THREE.SphereGeometry(0.16, 20, 20), new THREE.MeshStandardMaterial({ color: 0xffffff }));
-                pt2.position.set(2.2, 0.16, 0);
-                platformGroup.add(pt2);
-
-                const v1Arrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), pt1.position, 1.0, 0x34d399, 0.25, 0.16);
-                const v2Arrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), pt2.position, 2.0, 0x34d399, 0.3, 0.18);
-                platformGroup.add(v1Arrow, v2Arrow);
-
-                const aT1Arrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), new THREE.Vector3(1.1, 0.34, 0), 0.65, 0xfbbf24, 0.22, 0.14);
-                const aT2Arrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), new THREE.Vector3(2.2, 0.34, 0), 1.3, 0xfbbf24, 0.26, 0.16);
-                platformGroup.add(aT1Arrow, aT2Arrow);
-
-                const omegaArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0.1, 0), 2.3, 0x22d3ee, 0.35, 0.22);
-                const alphaArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0.32, 0.1, 0), 1.6, 0xe879f9, 0.32, 0.2);
-                rootGroup.add(omegaArrow, alphaArrow);
-
-                const omegaLbl = ui.label('ω⃗ (Right-Hand Thumb)', [0, 2.55, 0], '#67e8f9', rootGroup);
-                const alphaLbl = ui.label('α⃗ (Same Dir)', [0.55, 1.85, 0], '#f0abfc', rootGroup);
-                ui.label('v⃗₁ (r₁=1m)', [1.1, 0.55, -0.7], '#6ee7b7', platformGroup);
-                ui.label('v⃗₂ = 2v⃗₁ (r₂=2m)', [2.2, 0.55, -1.4], '#6ee7b7', platformGroup);
-
-                let spinSign = 1;
-                let isSpeedingUp = true;
+                let mode = 'tension'; // 'tension', 'gravity', 'friction'
+                let mass = 2.0;
+                let speed = 4.0;
+                let radius = 2.2;
                 let angle = 0;
-                let omegaMag = 2.0;
 
-                const dirBtn = document.getElementById('sim2-dir-btn');
-                const speedUpBtn = document.getElementById('sim2-speedup-btn');
-                const slowDownBtn = document.getElementById('sim2-slowdown-btn');
-                const statusText = document.getElementById('sim2-status-text');
-
-                function updateArrows() {
-                    omegaArrow.setDirection(new THREE.Vector3(0, spinSign, 0));
-                    omegaArrow.position.set(0, spinSign > 0 ? 0.1 : -0.1, 0);
-                    omegaLbl.pos.set(0, spinSign > 0 ? 2.55 : -2.55, 0);
-
-                    const alphaSign = isSpeedingUp ? spinSign : -spinSign;
-                    alphaArrow.setDirection(new THREE.Vector3(0, alphaSign, 0));
-                    alphaArrow.position.set(0.32, alphaSign > 0 ? 0.1 : -0.1, 0);
-                    alphaLbl.pos.set(0.55, alphaSign > 0 ? 1.85 : -1.85, 0);
-                    alphaLbl.setText(isSpeedingUp ? 'α⃗ (Same as ω⃗)' : 'α⃗ (Opposite ω⃗)');
-
-                    const vDir = new THREE.Vector3(0, 0, -spinSign);
-                    const aTDir = new THREE.Vector3(0, 0, -alphaSign);
-                    v1Arrow.setDirection(vDir);
-                    v2Arrow.setDirection(vDir);
-                    aT1Arrow.setDirection(aTDir);
-                    aT2Arrow.setDirection(aTDir);
-
-                    statusText.textContent = isSpeedingUp
-                        ? 'Status: Speeding Up (ω⃗ & α⃗ ဦးတည်ရာတူ)'
-                        : 'Status: Slowing Down (ω⃗ & α⃗ ဆန့်ကျင်ဘက်)';
-                }
-
-                dirBtn.addEventListener('click', () => {
-                    spinSign *= -1;
-                    dirBtn.textContent = spinSign > 0 ? 'Spin: Counter-Clockwise (CCW)' : 'Spin: Clockwise (CW)';
-                    updateArrows();
-                });
-
-                speedUpBtn.addEventListener('click', () => {
-                    isSpeedingUp = true;
-                    speedUpBtn.className = 'px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold transition';
-                    slowDownBtn.className = 'px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition';
-                    updateArrows();
-                });
-
-                slowDownBtn.addEventListener('click', () => {
-                    isSpeedingUp = false;
-                    slowDownBtn.className = 'px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold transition';
-                    speedUpBtn.className = 'px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition';
-                    updateArrows();
-                });
-
-                updateArrows();
-
-                return (dt) => {
-                    if (isSpeedingUp) {
-                        omegaMag += 0.45 * dt;
-                        if (omegaMag > 3.2) omegaMag = 1.2;
-                    } else {
-                        omegaMag -= 0.45 * dt;
-                        if (omegaMag < 0.8) omegaMag = 3.0;
-                    }
-
-                    angle += spinSign * omegaMag * dt;
-                    platformGroup.rotation.y = angle;
-
-                    const vScale = omegaMag * 0.55;
-                    v1Arrow.setLength(Math.max(0.4, vScale), 0.22, 0.14);
-                    v2Arrow.setLength(Math.max(0.8, vScale * 2), 0.28, 0.17);
-
-                    const v1Val = (1.0 * omegaMag).toFixed(1);
-                    const v2Val = (2.0 * omegaMag).toFixed(1);
-                    ui.info(`<b>Linear & Angular Relations (v = rω, aT = rα):</b> အပြင်ဘက်အမှုန် (r₂=2m) သည် အတွင်းဘက်အမှုန် (r₁=1m) ထက် မျဉ်းဖြောင့်အလျင် ၂ ဆပိုမြန်သည် — <span style="color:#6ee7b7;font-family:monospace;">v₁ = ${v1Val} m/s | v₂ = ${v2Val} m/s</span>`);
-                };
-            });
-        }
-
-        // 3D Viewer 1.3: Centripetal (ac), Tangential (aT) & Resultant Acceleration (a)
-        function setupSim3() {
-            const legend = [
-                { color: '#34d399', label: 'v⃗ (Tangent)' },
-                { color: '#38bdf8', label: 'a⃗c (Center)' },
-                { color: '#fbbf24', label: 'a⃗T' },
-                { color: '#f43f5e', label: 'a⃗ = a⃗c + a⃗T' }
-            ];
-
-            init3DViewer('viewer-1-3', legend, (rootGroup, camera, scene, ui) => {
-                camera.position.set(0, 5.2, 7.2);
-
-                const trackRadius = 2.5;
-                const trackRing = new THREE.Mesh(
-                    new THREE.TorusGeometry(trackRadius, 0.05, 16, 72).rotateX(Math.PI / 2),
-                    new THREE.MeshStandardMaterial({ color: 0x475569 })
-                );
+                // Track ring
+                const ringMat = new THREE.MeshBasicMaterial({ color: 0x64748b });
+                let trackRing = new THREE.Mesh(new THREE.TorusGeometry(radius, 0.035, 16, 72).rotateX(Math.PI / 2), ringMat);
                 rootGroup.add(trackRing);
 
-                const centerDot = new THREE.Mesh(
-                    new THREE.SphereGeometry(0.14, 16, 16),
+                // Center object (Hand/Anchor or Sun or Center Marker)
+                const centerGroup = new THREE.Group();
+                rootGroup.add(centerGroup);
+
+                const anchorMesh = new THREE.Mesh(
+                    new THREE.CylinderGeometry(0.22, 0.22, 0.5, 24),
                     new THREE.MeshStandardMaterial({ color: 0x94a3b8 })
                 );
-                rootGroup.add(centerDot);
+                const sunMesh = new THREE.Mesh(
+                    new THREE.SphereGeometry(0.62, 32, 32),
+                    new THREE.MeshStandardMaterial({ color: 0xf59e0b, emissive: 0xd97706, emissiveIntensity: 0.45 })
+                );
+                sunMesh.visible = false;
+                centerGroup.add(anchorMesh, sunMesh);
 
+                // Orbiting Holder
                 const holder = new THREE.Group();
                 rootGroup.add(holder);
 
+                // String / Cord line
+                const cordGeom = new THREE.CylinderGeometry(0.03, 0.03, 1, 12);
+                cordGeom.rotateZ(Math.PI / 2);
+                const cordMesh = new THREE.Mesh(cordGeom, new THREE.MeshBasicMaterial({ color: 0xe2e8f0 }));
+                holder.add(cordMesh);
+
+                // Moving Body (Ball / Planet / Car)
                 const bodyMesh = new THREE.Mesh(
-                    new THREE.SphereGeometry(0.22, 24, 24),
-                    new THREE.MeshStandardMaterial({ color: 0xffffff })
+                    new THREE.SphereGeometry(0.28, 24, 24),
+                    new THREE.MeshStandardMaterial({ color: 0xfbbf24, roughness: 0.3 })
                 );
-                bodyMesh.position.set(trackRadius, 0, 0);
                 holder.add(bodyMesh);
 
-                const origin = new THREE.Vector3(trackRadius, 0, 0);
-                const vArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), origin, 1.5, 0x34d399, 0.25, 0.15);
-                const acArrow = new THREE.ArrowHelper(new THREE.Vector3(-1, 0, 0), origin, 1.6, 0x38bdf8, 0.28, 0.16);
-                const aTArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), origin, 1.2, 0xfbbf24, 0.25, 0.15);
-                const aResArrow = new THREE.ArrowHelper(new THREE.Vector3(-1, 0, -1).normalize(), origin, 2.0, 0xf43f5e, 0.32, 0.18);
-                holder.add(vArrow, acArrow, aTArrow, aResArrow);
+                // Force & Velocity Arrows
+                const fcArrow = new THREE.ArrowHelper(new THREE.Vector3(-1, 0, 0), new THREE.Vector3(radius, 0, 0), 1.4, 0x38bdf8, 0.3, 0.18);
+                const vArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 0, -1), new THREE.Vector3(radius, 0, 0), 1.4, 0x34d399, 0.26, 0.16);
+                holder.add(fcArrow, vArrow);
 
-                ui.label('Center (O)', [0, 0.35, 0], '#cbd5e1', rootGroup);
-                ui.label('a⃗c (ဗဟိုချဉ်းအရှိန်)', [1.2, 0.35, 0], '#7dd3fc', holder);
-                const aTLbl = ui.label('a⃗T (ထိမျဉ်းအရှိန်)', [2.7, 0.35, -1.1], '#fde047', holder);
-                const aResLbl = ui.label('a⃗ (ရလဒ်အရှိန်)', [1.3, 0.45, -1.2], '#fda4af', holder);
+                const centerLbl = ui.label('Center / Hand (O)', [0, 0.55, 0], '#cbd5e1', centerGroup);
+                const fcLbl = ui.label('F⃗c = Tension (T)', [1.1, 0.42, 0], '#7dd3fc', holder);
+                const vLbl = ui.label('v⃗ (Tangent)', [2.3, 0.42, -0.9], '#6ee7b7', holder);
 
-                let acVal = 4.0;
-                let aTVal = 3.0;
-                let theta = 0;
+                const mSlider = document.getElementById('sim21-m-slider');
+                const vSlider = document.getElementById('sim21-v-slider');
+                const rSlider = document.getElementById('sim21-r-slider');
+                const mValEl = document.getElementById('sim21-m-val');
+                const vValEl = document.getElementById('sim21-v-val');
+                const rValEl = document.getElementById('sim21-r-val');
 
-                const acSlider = document.getElementById('sim3-ac-slider');
-                const aTSlider = document.getElementById('sim3-at-slider');
-                const acLabel = document.getElementById('sim3-ac-label');
-                const aTLabel = document.getElementById('sim3-at-label');
-                const uniformBtn = document.getElementById('sim3-uniform-btn');
-                const nonuniformBtn = document.getElementById('sim3-nonuniform-btn');
+                function rebuildTrackAndArrows() {
+                    mValEl.textContent = `${mass.toFixed(1)} kg`;
+                    vValEl.textContent = `${speed.toFixed(1)} m/s`;
+                    rValEl.textContent = `${radius.toFixed(1)} m`;
 
-                function updateAccelerationVectors() {
-                    acLabel.textContent = `${acVal.toFixed(1)} m/s²`;
-                    aTLabel.textContent = `${aTVal.toFixed(1)} m/s²`;
+                    rootGroup.remove(trackRing);
+                    trackRing.geometry.dispose();
+                    trackRing = new THREE.Mesh(new THREE.TorusGeometry(radius, 0.035, 16, 72).rotateX(Math.PI / 2), ringMat);
+                    rootGroup.add(trackRing);
 
-                    const aRes = Math.sqrt(acVal * acVal + aTVal * aTVal);
-                    const phiRad = Math.atan2(aTVal, acVal);
-                    const phiDeg = (phiRad * 180) / Math.PI;
+                    bodyMesh.position.set(radius, 0, 0);
+                    bodyMesh.scale.setScalar(0.8 + mass * 0.12);
 
-                    const scale = 0.34;
-                    acArrow.setLength(Math.max(0.3, acVal * scale), 0.26, 0.15);
+                    cordMesh.visible = (mode === 'tension');
+                    cordMesh.scale.set(radius, 1, 1);
+                    cordMesh.position.set(radius / 2, 0, 0);
 
-                    if (aTVal <= 0.01) {
-                        aTArrow.visible = false;
-                        aTLbl.el.style.display = 'none';
-                        aResArrow.setDirection(new THREE.Vector3(-1, 0, 0));
-                        aResArrow.setLength(Math.max(0.3, acVal * scale), 0.3, 0.17);
-                        aResLbl.setText('a⃗ = a⃗c (Uniform)');
-                    } else {
-                        aTArrow.visible = true;
-                        aTLbl.el.style.display = '';
-                        aTArrow.setLength(aTVal * scale, 0.24, 0.14);
-                        const resDir = new THREE.Vector3(-acVal, 0, -aTVal).normalize();
-                        aResArrow.setDirection(resDir);
-                        aResArrow.setLength(aRes * scale, 0.3, 0.17);
-                        aResLbl.setText(`a⃗ (${aRes.toFixed(1)} m/s²)`);
-                    }
+                    anchorMesh.visible = (mode !== 'gravity');
+                    sunMesh.visible = (mode === 'gravity');
 
-                    const modeDesc = aTVal <= 0.01
-                        ? '<b>Uniform Circular Motion (aT = 0):</b> အမြန်နှုန်းကိန်းသေဖြစ်၍ ဗဟိုချဉ်းအရှိန် a⃗c တစ်ခုတည်းသာ ရှိသည်'
-                        : '<b>Nonuniform Circular Motion (aT ≠ 0):</b> ရလဒ်အရှိန် a = √(ac² + aT²) နှင့် tan φ = aT / ac';
-                    ui.info(`${modeDesc} — <span style="color:#fda4af;font-family:monospace;">ac = ${acVal.toFixed(2)} | aT = ${aTVal.toFixed(2)} | a = ${aRes.toFixed(2)} m/s² | φ = ${phiDeg.toFixed(1)}°</span>`);
+                    const fc = (mass * speed * speed) / radius;
+                    const fcLen = Math.max(0.45, Math.min(radius - 0.15, fc * 0.055));
+                    const vLen = Math.max(0.5, Math.min(2.2, speed * 0.28));
+
+                    fcArrow.position.set(radius, 0, 0);
+                    fcArrow.setLength(fcLen, 0.28, 0.16);
+
+                    vArrow.position.set(radius, 0, 0);
+                    vArrow.setLength(vLen, 0.25, 0.15);
+
+                    fcLbl.pos.set(radius - fcLen * 0.55, 0.42, 0);
+                    vLbl.pos.set(radius, 0.42, -vLen * 0.65);
+
+                    const modeText = mode === 'tension'
+                        ? '<b>1. Tension Force (T):</b> ကြိုးဖြင့်လှည့်ရာတွင် ကြိုးတင်းအားသည် ဗဟိုချဉ်းအား (Fc = T) အဖြစ် ဆောင်ရွက်သည်'
+                        : mode === 'gravity'
+                        ? '<b>2. Gravitational Force (FG):</b> နေကို ကမ္ဘာပတ်ရာတွင် ဆွဲငင်အားသည် ဗဟိုချဉ်းအား (Fc = FG) ဖြစ်သည်'
+                        : '<b>3. Frictional Force (Ff):</b> မြေပြင်ညီလမ်းကွေ့တွင် တာယာနှင့်လမ်းကြား ပွတ်မှုအားသည် ဗဟိုချဉ်းအား (Fc = Ff) ဖြစ်သည်';
+
+                    ui.info(`${modeText} — <span style="color:#7dd3fc;font-family:monospace;">Fc = mv²/r = ${fc.toFixed(2)} N</span>`);
                 }
 
-                acSlider.addEventListener('input', () => {
-                    acVal = parseFloat(acSlider.value);
-                    updateAccelerationVectors();
+                document.querySelectorAll('.sim21-mode-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        mode = btn.dataset.mode;
+                        document.querySelectorAll('.sim21-mode-btn').forEach(b => {
+                            b.className = 'sim21-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-white transition';
+                        });
+                        btn.className = 'sim21-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition';
+
+                        if (mode === 'tension') {
+                            centerLbl.setText('Hand / Pivot (O)');
+                            fcLbl.setText('F⃗c = Tension (T)');
+                            bodyMesh.material.color.setHex(0xfbbf24);
+                        } else if (mode === 'gravity') {
+                            centerLbl.setText('Sun / Planet');
+                            fcLbl.setText('F⃗c = Gravity (FG)');
+                            bodyMesh.material.color.setHex(0x38bdf8);
+                        } else {
+                            centerLbl.setText('Curve Center (O)');
+                            fcLbl.setText('F⃗c = Friction (Ff)');
+                            bodyMesh.material.color.setHex(0xf43f5e);
+                        }
+                        rebuildTrackAndArrows();
+                    });
                 });
 
-                aTSlider.addEventListener('input', () => {
-                    aTVal = parseFloat(aTSlider.value);
-                    if (aTVal === 0) {
-                        uniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white transition';
-                        nonuniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    } else {
-                        nonuniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 text-white transition';
-                        uniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    }
-                    updateAccelerationVectors();
-                });
+                mSlider.addEventListener('input', () => { mass = parseFloat(mSlider.value); rebuildTrackAndArrows(); });
+                vSlider.addEventListener('input', () => { speed = parseFloat(vSlider.value); rebuildTrackAndArrows(); });
+                rSlider.addEventListener('input', () => { radius = parseFloat(rSlider.value); rebuildTrackAndArrows(); });
 
-                uniformBtn.addEventListener('click', () => {
-                    aTVal = 0.0;
-                    aTSlider.value = '0.0';
-                    uniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white transition';
-                    nonuniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    updateAccelerationVectors();
-                });
-
-                nonuniformBtn.addEventListener('click', () => {
-                    if (aTVal === 0) {
-                        aTVal = 3.0;
-                        aTSlider.value = '3.0';
-                    }
-                    nonuniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 text-white transition';
-                    uniformBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
-                    updateAccelerationVectors();
-                });
-
-                updateAccelerationVectors();
+                rebuildTrackAndArrows();
 
                 return (dt) => {
-                    const angularSpeed = 0.65 * Math.sqrt(acVal);
-                    theta += angularSpeed * dt;
-                    holder.rotation.y = theta;
+                    const omega = (speed / radius) * 0.45;
+                    angle += omega * dt;
+                    holder.rotation.y = angle;
+                };
+            });
+        }
+
+        // 3D Viewer 2.2: Banking of Roads & Vertical Circle Motion
+        function setupSimBanking() {
+            const legend = [
+                { color: '#38bdf8', label: 'F⃗N (Normal)' },
+                { color: '#34d399', label: 'FN sinθ = Fc' },
+                { color: '#f43f5e', label: 'w⃗ = mg' }
+            ];
+
+            init3DViewer('viewer-banking', legend, (rootGroup, camera, scene, ui) => {
+                camera.position.set(0, 3.2, 7.6);
+
+                let subMode = 'banked'; // 'banked' or 'vertical'
+                let bankDeg = 22;
+                let vertPos = 'bottom'; // 'bottom', 'side', 'top'
+
+                // --- Group A: Banked Road Free-Body Diagram ---
+                const bankGroup = new THREE.Group();
+                rootGroup.add(bankGroup);
+
+                const horizPlane = new THREE.Mesh(
+                    new THREE.BoxGeometry(5.6, 0.08, 3.2),
+                    new THREE.MeshStandardMaterial({ color: 0x334155, transparent: true, opacity: 0.55 })
+                );
+                horizPlane.position.y = -1.1;
+                bankGroup.add(horizPlane);
+
+                const rampPivot = new THREE.Group();
+                rampPivot.position.set(-2.3, -1.06, 0);
+                bankGroup.add(rampPivot);
+
+                const roadSlab = new THREE.Mesh(
+                    new THREE.BoxGeometry(5.2, 0.14, 3.0),
+                    new THREE.MeshStandardMaterial({ color: 0x475569 })
+                );
+                roadSlab.position.set(2.6, 0, 0);
+                rampPivot.add(roadSlab);
+
+                const carBody = new THREE.Mesh(
+                    new THREE.BoxGeometry(1.1, 0.55, 0.75),
+                    new THREE.MeshStandardMaterial({ color: 0x6366f1 })
+                );
+                carBody.position.set(2.6, 0.35, 0);
+                rampPivot.add(carBody);
+
+                // Arrows on car (in bankGroup world-aligned coordinates around car center)
+                const carAnchor = new THREE.Group();
+                bankGroup.add(carAnchor);
+
+                const fnArrow = new THREE.ArrowHelper(new THREE.Vector3(-0.4, 0.9, 0).normalize(), new THREE.Vector3(), 2.1, 0x38bdf8, 0.3, 0.18);
+                const fnyArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(), 1.8, 0xa5b4fc, 0.25, 0.15);
+                const fnxArrow = new THREE.ArrowHelper(new THREE.Vector3(-1, 0, 0), new THREE.Vector3(), 1.2, 0x34d399, 0.28, 0.16);
+                const mgArrow = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(), 1.8, 0xf43f5e, 0.28, 0.16);
+                carAnchor.add(fnArrow, fnyArrow, fnxArrow, mgArrow);
+
+                const fnLbl = ui.label('F⃗N (Normal)', [-0.8, 2.0, 0], '#7dd3fc', carAnchor);
+                const fnxLbl = ui.label('FN sinθ = mv²/r (Fc)', [-1.55, 0.25, 0], '#6ee7b7', carAnchor);
+                const fnyLbl = ui.label('FN cosθ', [0.55, 1.75, 0], '#c7d2fe', carAnchor);
+                const mgLbl = ui.label('w⃗ = mg', [0.45, -1.75, 0], '#fda4af', carAnchor);
+
+                // --- Group B: Vertical Circle Motion ---
+                const vertGroup = new THREE.Group();
+                vertGroup.visible = false;
+                rootGroup.add(vertGroup);
+
+                const vertRadius = 2.2;
+                const vertTrack = new THREE.Mesh(
+                    new THREE.TorusGeometry(vertRadius, 0.04, 16, 72),
+                    new THREE.MeshBasicMaterial({ color: 0x64748b })
+                );
+                vertGroup.add(vertTrack);
+
+                const pivotDot = new THREE.Mesh(
+                    new THREE.SphereGeometry(0.14, 16, 16),
+                    new THREE.MeshStandardMaterial({ color: 0x94a3b8 })
+                );
+                vertGroup.add(pivotDot);
+
+                const bobHolder = new THREE.Group();
+                vertGroup.add(bobHolder);
+
+                const stringBar = new THREE.Mesh(
+                    new THREE.CylinderGeometry(0.025, 0.025, vertRadius, 12),
+                    new THREE.MeshBasicMaterial({ color: 0xe2e8f0 })
+                );
+                stringBar.position.y = -vertRadius / 2;
+                bobHolder.add(stringBar);
+
+                const bobMesh = new THREE.Mesh(
+                    new THREE.SphereGeometry(0.24, 24, 24),
+                    new THREE.MeshStandardMaterial({ color: 0xfbbf24 })
+                );
+                bobMesh.position.set(0, -vertRadius, 0);
+                bobHolder.add(bobMesh);
+
+                const tArrow = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -vertRadius, 0), 1.8, 0x38bdf8, 0.28, 0.16);
+                const wVertArrow = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(0, -vertRadius, 0), 1.0, 0xf43f5e, 0.25, 0.15);
+                vertGroup.add(tArrow, wVertArrow);
+
+                const tVertLbl = ui.label('T⃗ (Greatest at Bottom)', [0.85, -1.0, 0], '#7dd3fc', vertGroup);
+                const wVertLbl = ui.label('w⃗ = mg (Always Down)', [0.85, -2.85, 0], '#fda4af', vertGroup);
+                ui.label('Center (O)', [0, 0.35, 0], '#cbd5e1', vertGroup);
+
+                const bankSlider = document.getElementById('sim-bank-slider');
+                const bankLabel = document.getElementById('sim-bank-label');
+
+                function updateBankedScene() {
+                    const rad = (bankDeg * Math.PI) / 180;
+                    rampPivot.rotation.z = rad;
+
+                    const dist = 2.6;
+                    const cx = -2.3 + dist * Math.cos(rad) - 0.35 * Math.sin(rad);
+                    const cy = -1.06 + dist * Math.sin(rad) + 0.35 * Math.cos(rad);
+                    carAnchor.position.set(cx, cy, 0);
+
+                    const mgLen = 1.65;
+                    const fnLen = mgLen / Math.cos(rad);
+                    const fnxLen = mgLen * Math.tan(rad);
+
+                    fnArrow.setDirection(new THREE.Vector3(-Math.sin(rad), Math.cos(rad), 0).normalize());
+                    fnArrow.setLength(fnLen, 0.28, 0.16);
+
+                    fnyArrow.setLength(mgLen, 0.24, 0.14);
+                    fnxArrow.setLength(Math.max(0.25, fnxLen), 0.26, 0.15);
+                    mgArrow.setLength(mgLen, 0.26, 0.15);
+
+                    fnLbl.pos.set(-fnLen * Math.sin(rad) - 0.2, fnLen * Math.cos(rad) + 0.15, 0);
+                    fnxLbl.pos.set(-fnxLen - 0.65, 0.25, 0);
+                    fnyLbl.pos.set(0.55, mgLen, 0);
+                    mgLbl.pos.set(0.45, -mgLen, 0);
+
+                    const rVal = 100;
+                    const vMax = Math.sqrt(rVal * 9.8 * Math.tan(rad));
+                    bankLabel.textContent = `θ = ${bankDeg}° (tan θ = v²/rg)`;
+                    ui.info(`<b>Banking of Roads (tan θ = v²/rg):</b> လမ်းစောင်းထောင့် θ = ${bankDeg}° (r = 100 m) အတွက် ပွတ်မှုအားမလိုဘဲ အန္တရာယ်ကင်းစွာ ကွေ့နိုင်သော အမြန်နှုန်း — <span style="color:#6ee7b7;font-family:monospace;">v = √(rg tanθ) = ${vMax.toFixed(2)} m/s (${(vMax * 3.6).toFixed(1)} km/h)</span>`);
+                }
+
+                function updateVerticalScene() {
+                    if (vertPos === 'bottom') {
+                        bobHolder.rotation.z = 0;
+                        const bx = 0, by = -vertRadius;
+                        tArrow.position.set(bx, by, 0);
+                        tArrow.setDirection(new THREE.Vector3(0, 1, 0));
+                        tArrow.setLength(1.9, 0.28, 0.16);
+                        wVertArrow.position.set(bx, by, 0);
+                        wVertArrow.setLength(0.95, 0.24, 0.14);
+
+                        tVertLbl.pos.set(0.95, -1.1, 0);
+                        tVertLbl.setText('T⃗ = Fc + mg (Greatest)');
+                        wVertLbl.pos.set(0.95, -2.85, 0);
+                        ui.info(`<b>Vertical Circle — Lowest Point (အနိမ့်ဆုံးအမှတ်):</b> ကြိုးတင်းအား အများဆုံးဖြစ်သည် — <span style="color:#7dd3fc;font-family:monospace;">Fnet = Fc = T − mg  ⇒  T = mv²/r + mg</span>`);
+                    } else if (vertPos === 'top') {
+                        bobHolder.rotation.z = Math.PI;
+                        const bx = 0, by = vertRadius;
+                        tArrow.position.set(-0.12, by, 0);
+                        tArrow.setDirection(new THREE.Vector3(0, -1, 0));
+                        tArrow.setLength(0.85, 0.24, 0.14);
+                        wVertArrow.position.set(0.12, by, 0);
+                        wVertArrow.setLength(0.95, 0.24, 0.14);
+
+                        tVertLbl.pos.set(-1.15, 1.5, 0);
+                        tVertLbl.setText('T⃗ (Smallest, T=0 at vmin)');
+                        wVertLbl.pos.set(1.05, 1.5, 0);
+                        ui.info(`<b>Vertical Circle — Highest Point (အမြင့်ဆုံးအမှတ်):</b> ကြိုးတင်းအား အနည်းဆုံးဖြစ်သည် — <span style="color:#fde047;font-family:monospace;">Fc = T + mg  ⇒  At T=0, vmin = √(rg)</span>`);
+                    } else {
+                        bobHolder.rotation.z = Math.PI / 2;
+                        const bx = vertRadius, by = 0;
+                        tArrow.position.set(bx, by, 0);
+                        tArrow.setDirection(new THREE.Vector3(-1, 0, 0));
+                        tArrow.setLength(1.35, 0.26, 0.15);
+                        wVertArrow.position.set(bx, by, 0);
+                        wVertArrow.setLength(0.95, 0.24, 0.14);
+
+                        tVertLbl.pos.set(1.3, 0.42, 0);
+                        tVertLbl.setText('T⃗ = Fc = mv²/r');
+                        wVertLbl.pos.set(2.55, -0.8, 0);
+                        ui.info(`<b>Vertical Circle — Horizontal Side Position:</b> အလေးချိန်သည် အောက်သို့တည့်တည့်ကျနေ၍ ကြိုးတင်းအားတစ်ခုတည်းက ဗဟိုချဉ်းအား ပေးသည် — <span style="color:#7dd3fc;font-family:monospace;">T = Fc = mv²/r</span>`);
+                    }
+                }
+
+                bankSlider.addEventListener('input', () => {
+                    bankDeg = parseFloat(bankSlider.value);
+                    updateBankedScene();
+                });
+
+                const btnBanked = document.getElementById('mode-banked-btn');
+                const btnVert = document.getElementById('mode-vert-btn');
+                const bankCtrlPanel = document.getElementById('banked-controls');
+                const vertCtrlPanel = document.getElementById('vertical-controls');
+
+                btnBanked.addEventListener('click', () => {
+                    subMode = 'banked';
+                    bankGroup.visible = true;
+                    vertGroup.visible = false;
+                    bankCtrlPanel.classList.remove('hidden');
+                    vertCtrlPanel.classList.add('hidden');
+                    btnBanked.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition';
+                    btnVert.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white transition';
+                    updateBankedScene();
+                });
+
+                btnVert.addEventListener('click', () => {
+                    subMode = 'vertical';
+                    bankGroup.visible = false;
+                    vertGroup.visible = true;
+                    bankCtrlPanel.classList.add('hidden');
+                    vertCtrlPanel.classList.remove('hidden');
+                    btnVert.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 text-white transition';
+                    btnBanked.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white transition';
+                    updateVerticalScene();
+                });
+
+                document.querySelectorAll('.vert-pos-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        vertPos = btn.dataset.pos;
+                        document.querySelectorAll('.vert-pos-btn').forEach(b => {
+                            b.className = 'vert-pos-btn px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition';
+                        });
+                        btn.className = 'vert-pos-btn px-3.5 py-2 rounded-xl bg-rose-600 text-white text-xs font-bold transition';
+                        updateVerticalScene();
+                    });
+                });
+
+                updateBankedScene();
+                return () => {};
+            });
+        }
+
+        // 3D Viewer 2.3: Centrifuge Sedimentation & Centrifugal Governor
+        function setupSim2_2() {
+            const legend = [
+                { color: '#38bdf8', label: 'F⃗c (Inward)' },
+                { color: '#f43f5e', label: 'Dense Particles' },
+                { color: '#34d399', label: 'Light Liquid' }
+            ];
+
+            init3DViewer('viewer-2-2', legend, (rootGroup, camera, scene, ui) => {
+                camera.position.set(0, 3.6, 7.6);
+
+                let spinSpeed = 3.0;
+                let rotorAngle = 0;
+
+                const spindle = new THREE.Mesh(
+                    new THREE.CylinderGeometry(0.14, 0.14, 3.2, 20),
+                    new THREE.MeshStandardMaterial({ color: 0x94a3b8, metalness: 0.6, roughness: 0.3 })
+                );
+                rootGroup.add(spindle);
+
+                const rotorGroup = new THREE.Group();
+                rootGroup.add(rotorGroup);
+
+                const crossArm = new THREE.Mesh(
+                    new THREE.BoxGeometry(2.6, 0.14, 0.2),
+                    new THREE.MeshStandardMaterial({ color: 0x6366f1 })
+                );
+                crossArm.position.y = 0.6;
+                rotorGroup.add(crossArm);
+
+                // Two tilted test tubes
+                const tubeHolder1 = new THREE.Group();
+                tubeHolder1.position.set(1.25, 0.55, 0);
+                rotorGroup.add(tubeHolder1);
+
+                const tubeHolder2 = new THREE.Group();
+                tubeHolder2.position.set(-1.25, 0.55, 0);
+                rotorGroup.add(tubeHolder2);
+
+                function buildTube(parent, sideSign) {
+                    const tubePivot = new THREE.Group();
+                    parent.add(tubePivot);
+
+                    const glassTube = new THREE.Mesh(
+                        new THREE.CylinderGeometry(0.24, 0.24, 2.1, 24, 1, true),
+                        new THREE.MeshStandardMaterial({ color: 0xbae6fd, transparent: true, opacity: 0.35, side: THREE.DoubleSide })
+                    );
+                    glassTube.position.y = -1.0;
+                    tubePivot.add(glassTube);
+
+                    // Light fraction (top)
+                    const lightFluid = new THREE.Mesh(
+                        new THREE.CylinderGeometry(0.21, 0.21, 1.1, 20),
+                        new THREE.MeshStandardMaterial({ color: 0x34d399, transparent: true, opacity: 0.7 })
+                    );
+                    lightFluid.position.y = -0.75;
+                    tubePivot.add(lightFluid);
+
+                    // Dense sediment (bottom tip)
+                    const denseSediment = new THREE.Mesh(
+                        new THREE.CylinderGeometry(0.21, 0.21, 0.55, 20),
+                        new THREE.MeshStandardMaterial({ color: 0xf43f5e })
+                    );
+                    denseSediment.position.y = -1.65;
+                    tubePivot.add(denseSediment);
+
+                    const fcArrow = new THREE.ArrowHelper(new THREE.Vector3(-sideSign, 0, 0), new THREE.Vector3(0, -1.2, 0), 1.1, 0x38bdf8, 0.25, 0.15);
+                    tubePivot.add(fcArrow);
+
+                    return tubePivot;
+                }
+
+                const tube1 = buildTube(tubeHolder1, 1);
+                const tube2 = buildTube(tubeHolder2, -1);
+
+                ui.label('Spindle Axis', [0, 1.75, 0], '#cbd5e1', rootGroup);
+                ui.label('Dense Particles (Bottom)', [1.8, -1.1, 0], '#fda4af', tube1);
+                ui.label('Low-Density Fluid (Top)', [1.4, -0.2, 0], '#6ee7b7', tube1);
+
+                const speedSlider = document.getElementById('sim22-speed-slider');
+                const speedLabel = document.getElementById('sim22-speed-label');
+
+                function updateInfo() {
+                    speedLabel.textContent = `ω = ${spinSpeed.toFixed(1)} rad/s`;
+                    ui.info(`<b>Centrifuge & Sedimentation Principle:</b> အလွန်လျင်မြန်စွာ လှည့်ပတ်သောအခါ သိပ်သည်းဆများသော အမှုန်များသည် ပြွန်အောက်ခြေ (အပြင်ဘက်) သို့ အနည်ထိုင်ပြီး သိပ်သည်းဆနည်းသော အရည်သည် အပေါ်သို့ တက်လာသည် — <span style="color:#fda4af;font-family:monospace;">ω = ${spinSpeed.toFixed(1)} rad/s</span>`);
+                }
+
+                speedSlider.addEventListener('input', () => {
+                    spinSpeed = parseFloat(speedSlider.value);
+                    updateInfo();
+                });
+
+                updateInfo();
+
+                return (dt) => {
+                    rotorAngle += spinSpeed * dt;
+                    rotorGroup.rotation.y = rotorAngle;
+
+                    const tiltAngle = Math.min(1.25, spinSpeed * 0.19);
+                    tube1.rotation.z = tiltAngle;
+                    tube2.rotation.z = -tiltAngle;
                 };
             });
         }
 
         // ==========================================
-        // 3. INTERACTIVE KINEMATICS & ACCELERATION SOLVER
+        // 3. INTERACTIVE CIRCULAR FORCE & BANKING SOLVER
         // ==========================================
-        function runKinematicsSolver() {
-            const w0 = parseFloat(document.getElementById('calc-w0')?.value) || 0;
-            const alpha = parseFloat(document.getElementById('calc-alpha')?.value) || 0;
-            const t = Math.max(0, parseFloat(document.getElementById('calc-t')?.value) || 0);
-            const r = Math.max(0.01, parseFloat(document.getElementById('calc-r')?.value) || 0.5);
+        function runCircularForceSolver() {
+            const m = Math.max(0.01, parseFloat(document.getElementById('calc-m')?.value) || 2.0);
+            const r = Math.max(0.05, parseFloat(document.getElementById('calc-r')?.value) || 1.0);
+            const v = Math.max(0, parseFloat(document.getElementById('calc-v')?.value) || 6.0);
+            const g = 9.8;
 
-            const w = w0 + alpha * t;
-            const theta = w0 * t + 0.5 * alpha * t * t;
-            const rev = theta / (2 * Math.PI);
-            const v = r * Math.abs(w);
-            const aT = r * Math.abs(alpha);
-            const ac = r * w * w;
-            const aRes = Math.sqrt(ac * ac + aT * aT);
-            const phiDeg = ac > 0 ? (Math.atan2(aT, ac) * 180) / Math.PI : (aT > 0 ? 90 : 0);
+            const omega = v / r;
+            const ac = (v * v) / r;
+            const fc = m * ac;
+            const w = m * g;
+            const bankRad = Math.atan((v * v) / (r * g));
+            const bankDeg = (bankRad * 180) / Math.PI;
+            const tBottom = fc + w;
+            const tTop = Math.max(0, fc - w);
+            const vMinTop = Math.sqrt(r * g);
 
             const out = document.getElementById('calc-output');
             if (out) {
                 out.innerHTML = `
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm myanmar-text">
                         <div class="p-3.5 rounded-xl bg-white/10 border border-white/15">
-                            <div class="text-xs text-indigo-300 font-bold">1. Final Angular Velocity ($\omega = \omega_0 + \alpha t$)</div>
-                            <div class="font-mono font-bold text-amber-300 text-base mt-1">${w.toFixed(2)} rad/s</div>
-                            <div class="text-xs text-slate-300 mt-0.5">RPM: ${((w * 60) / (2 * Math.PI)).toFixed(1)} rev/min</div>
+                            <div class="text-xs text-indigo-300 font-bold">1. Centripetal Force ($F_c = \frac{mv^2}{r}$)</div>
+                            <div class="font-mono font-bold text-sky-300 text-base mt-1">${fc.toFixed(2)} N</div>
+                            <div class="text-xs text-slate-300 mt-0.5">$a_c = ${ac.toFixed(2)}\text{ m/s}^2$, $\omega = ${omega.toFixed(2)}\text{ rad/s}$</div>
                         </div>
                         <div class="p-3.5 rounded-xl bg-white/10 border border-white/15">
-                            <div class="text-xs text-indigo-300 font-bold">2. Angular Displacement ($\theta = \omega_0 t + \frac{1}{2}\alpha t^2$)</div>
-                            <div class="font-mono font-bold text-emerald-300 text-base mt-1">${theta.toFixed(2)} rad</div>
-                            <div class="text-xs text-slate-300 mt-0.5">ပတ်ရေ (Revolutions): ${rev.toFixed(2)} rev</div>
+                            <div class="text-xs text-indigo-300 font-bold">2. Safe Banking Angle ($\tan\theta = \frac{v^2}{rg}$)</div>
+                            <div class="font-mono font-bold text-emerald-300 text-base mt-1">${bankDeg.toFixed(2)}°</div>
+                            <div class="text-xs text-slate-300 mt-0.5">ပွတ်မှုအားမလိုဘဲ ကွေ့နိုင်သော လမ်းစောင်းထောင့်</div>
                         </div>
                         <div class="p-3.5 rounded-xl bg-white/10 border border-white/15">
-                            <div class="text-xs text-indigo-300 font-bold">3. Tangential Speed & Accel ($v = r\omega, a_T = r\alpha$)</div>
-                            <div class="font-mono font-bold text-cyan-300 text-base mt-1">v = ${v.toFixed(2)} m/s</div>
-                            <div class="text-xs text-slate-300 mt-0.5">a_T = ${aT.toFixed(2)} m/s²</div>
+                            <div class="text-xs text-indigo-300 font-bold">3. Vertical Circle: Bottom Tension</div>
+                            <div class="font-mono font-bold text-amber-300 text-base mt-1">T_bottom = ${tBottom.toFixed(2)} N</div>
+                            <div class="text-xs text-slate-300 mt-0.5">$T = F_c + mg$ (အများဆုံး ကြိုးတင်းအား)</div>
                         </div>
-                        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15">
-                            <div class="text-xs text-indigo-300 font-bold">4. Centripetal Acceleration ($a_c = r\omega^2$)</div>
-                            <div class="font-mono font-bold text-sky-300 text-base mt-1">${ac.toFixed(2)} m/s²</div>
-                            <div class="text-xs text-slate-300 mt-0.5">ဗဟိုချက်သို့ ဦးတည်သည်</div>
-                        </div>
-                        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15 sm:col-span-2">
-                            <div class="text-xs text-indigo-300 font-bold">5. Resultant Acceleration ($a = \sqrt{a_c^2 + a_T^2}$) & Direction ($\phi$)</div>
-                            <div class="font-mono font-bold text-rose-300 text-base mt-1">a = ${aRes.toFixed(2)} m/s² &nbsp;|&nbsp; $\phi = \tan^{-1}(a_T/a_c) = $ ${phiDeg.toFixed(1)}°</div>
-                            <div class="text-xs text-slate-300 mt-0.5">အချင်းဝက် (radius) နှင့် $\phi$ ထောင့်စောင်း၍ ဗဟိုဘက်သို့ ဦးတည်သည်</div>
+                        <div class="p-3.5 rounded-xl bg-white/10 border border-white/15 sm:col-span-3">
+                            <div class="text-xs text-indigo-300 font-bold">4. Vertical Circle: Top Tension & Critical Min Speed ($v_{\min} = \sqrt{rg}$)</div>
+                            <div class="font-mono font-bold text-rose-300 text-base mt-1">T_top = ${tTop.toFixed(2)} N &nbsp;|&nbsp; Critical Speed v_min = ${vMinTop.toFixed(2)} m/s</div>
+                            <div class="text-xs text-slate-300 mt-0.5">${v >= vMinTop ? '✅ အမြန်နှုန်း လုံလောက်သဖြင့် အမြင့်ဆုံးအမှတ်ကို စက်ဝိုင်းပတ်အတိုင်း ဆက်လက်ဖြတ်ကျော်နိုင်သည်' : '⚠️ အမြန်နှုန်း v < √(rg) ဖြစ်နေသဖြင့် အမြင့်ဆုံးအမှတ်မရောက်မီ ကြိုးလျော့ကျသွားမည်'}</div>
                         </div>
                     </div>
                 `;
@@ -1025,48 +1086,48 @@
         // ==========================================
         const quizQuestions = [
             {
-                q: "1. Rigid body တစ်ခု လည်ပတ်နေစဉ် ၎င်းတွင်ပါဝင်သော အမှုန်အားလုံးအတွက် မည်သည့်တန်ဖိုး တူညီသနည်း။",
+                q: "1. ဒေါင်လိုက်စက်ဝိုင်း (Vertical Circle) အတိုင်း ကြိုးဖြင့်လွှဲနေသော ဘောလုံးတစ်လုံးအတွက် မည်သည့်အမှတ်တွင် ကြိုးတင်းအား (Tension) အများဆုံးဖြစ်သနည်း။",
                 options: [
-                    "Tangential velocity (v)",
-                    "Angular velocity (ω)",
-                    "Centripetal acceleration (ac)",
-                    "Linear displacement (s)"
-                ],
-                answer: 1,
-                explanation: "Rigid body တစ်ခုလုံးသည် ဘုံဝင်ရိုးတစ်ခုတည်းကို ဗဟိုပြုလည်ပတ်သောကြောင့် အမှုန်တိုင်း၏ Angular velocity (ω) တူညီပါသည်။ Linear တန်ဖိုးများမှာမူ အချင်းဝက် (r) ပေါ်မူတည်၍ ကွာခြားပါသည်။"
-            },
-            {
-                q: "2. လည်ပတ်နေသော အရာဝတ္ထုတစ်ခု အရှိန်လျော့ကျသွား (slowing down) သောအခါ angular velocity vector (ω) နှင့် angular acceleration vector (α) တို့၏ ဦးတည်ရာ မည်သို့ရှိသနည်း။",
-                options: [
-                    "ဦးတည်ရာ တူညီသည် (Same direction)",
-                    "ထောင့်မှန်ကျသည် (Perpendicular)",
-                    "ဦးတည်ရာ ဆန့်ကျင်ဘက်ဖြစ်သည် (Opposite direction)",
-                    "တန်ဖိုး သုညဖြစ်သည်"
+                    "အမြင့်ဆုံးအမှတ် (Top / Highest point)",
+                    "ဘေးဘက် အလျားလိုက်အမှတ် (Horizontal side)",
+                    "အနိမ့်ဆုံးအမှတ် (Bottom / Lowest point)",
+                    "နေရာတိုင်းတွင် တူညီသည်"
                 ],
                 answer: 2,
-                explanation: "အရှိန်မြန်လာလျှင် (speeding up) ω နှင့် α ဦးတည်ရာ တူညီပြီး၊ အရှိန်လျော့သွားလျှင် (slowing down) ဦးတည်ရာ ဆန့်ကျင်ဘက် ဖြစ်ပါသည်။"
+                explanation: "အနိမ့်ဆုံးအမှတ် (Lowest point) တွင် ကြိုးတင်းအား T သည် အပေါ်သို့ဆွဲပြီး အလေးချိန် mg သည် အောက်သို့ဆွဲသောကြောင့် Fc = T − mg ⇒ T = Fc + mg ဖြစ်၍ အများဆုံး ဖြစ်ပါသည်။"
             },
             {
-                q: "3. Uniform circular motion တွင် အမြန်နှုန်း (speed) ကိန်းသေဖြစ်သော်လည်း အရှိန် (centripetal acceleration) ဖြစ်ပေါ်ရခြင်း အကြောင်းရင်းမှာ အဘယ်နည်း။",
+                q: "2. ကားလမ်းကွေ့များတွင် အပြင်ဘက်နှုတ်ခမ်းကို အတွင်းဘက်ထက် မြှင့်တင်တည်ဆောက်ခြင်း (Banking of roads) ၏ အဓိက ရည်ရွယ်ချက်မှာ အဘယ်နည်း။",
                 options: [
-                    "အလျင် (velocity) ၏ ပမာဏ ပြောင်းလဲသောကြောင့်",
-                    "အလျင် (velocity) ၏ ဦးတည်ရာ (direction) အဆက်မပြတ် ပြောင်းလဲသောကြောင့်",
-                    "အချင်းဝက် (radius) ပြောင်းလဲသောကြောင့်",
-                    "Tangential acceleration ရှိသောကြောင့်"
+                    "ကား၏ အမြန်နှုန်းကို လျှော့ချရန်",
+                    "Normal force (FN) ၏ အလျားလိုက်အစိတ်အပိုင်း FN sinθ ဖြင့် လိုအပ်သော ဗဟိုချဉ်းအား (Fc) ရရှိစေရန်",
+                    "ကား၏ အလေးချိန် mg ကို လျှော့ချရန်",
+                    "Centrifugal force ကို တိုးမြှင့်ရန်"
                 ],
                 answer: 1,
-                explanation: "Velocity သည် vector ဖြစ်သဖြင့် speed (ပမာဏ) မပြောင်းလဲသော်လည်း direction (ဦးတည်ရာ) အဆက်မပြတ် ပြောင်းလဲနေခြင်းကြောင့် ဗဟိုချက်သို့ ဦးတည်သော centripetal acceleration ဖြစ်ပေါ်ပါသည်။"
+                explanation: "လမ်းစောင်းထားခြင်းဖြင့် Normal force ၏ အလျားလိုက်အစိတ်အပိုင်း FN sinθ က ဗဟိုချက်သို့ ဦးတည်ပြီး လိုအပ်သော Centripetal force ကို ပေးစွမ်းနိုင်သောကြောင့် လမ်းချော်ခြင်း (skidding) မှ ကာကွယ်ပေးပါသည်။"
             },
             {
-                q: "4. Nonuniform circular motion တွင် ရလဒ်အရှိန် (a) နှင့် ဗဟိုချဉ်းအရှိန် (ac) ကြားရှိ ထောင့် φ ကို ရှာသော ပုံသေနည်းအမှန်မှာ အဘယ်နည်း။",
+                q: "3. Centripetal force နှင့် Centrifugal force တို့သည် Newton's third law အရ Action-Reaction အတွဲ (pair) ဖြစ်ပါသလား။",
                 options: [
-                    "tan φ = v² / rg",
-                    "tan φ = ac / aT",
-                    "tan φ = aT / ac",
-                    "sin φ = aT / ac"
+                    "ဖြစ်ပါသည်၊ ပမာဏတူပြီး ဦးတည်ရာ ဆန့်ကျင်ဘက် ဖြစ်သောကြောင့်",
+                    "မဖြစ်ပါ၊ Centrifugal force သည် အားအစစ် (real force) မဟုတ်ဘဲ inertia ကြောင့် ခံစားရသော apparent force ဖြစ်သောကြောင့်",
+                    "ဖြစ်ပါသည်၊ အရာဝတ္ထုတစ်ခုတည်းပေါ်တွင် သက်ရောက်သောကြောင့်",
+                    "Uniform circular motion တွင်သာ ဖြစ်ပါသည်"
+                ],
+                answer: 1,
+                explanation: "Action-reaction forces များသည် အားအစစ်များဖြစ်ပြီး မတူညီသော အရာဝတ္ထုနှစ်ခုပေါ်တွင် သက်ရောက်ရပါမည်။ Centrifugal force သည် inertia ကြောင့် ခံစားရသော fictitious/apparent force သာဖြစ်၍ action-reaction pair မဟုတ်ပါ။"
+            },
+            {
+                q: "4. ကွေ့နေသော လမ်းစောင်းတစ်ခုတွင် ပွတ်မှုအား (friction) မလိုအပ်ဘဲ အန္တရာယ်ကင်းစွာ ကွေ့နိုင်သော Limiting speed (v) ကို ရှာသော ပုံသေနည်းမှာ အဘယ်နည်း။",
+                options: [
+                    "v = rg tan θ",
+                    "v = √(rg / tan θ)",
+                    "v = √(rg tan θ)",
+                    "v = √(g tan θ / r)"
                 ],
                 answer: 2,
-                explanation: "aT နှင့် ac တို့သည် တစ်ခုနှင့်တစ်ခု ထောင့်မှန်ကျနေသောကြောင့် ထောင့်မှန်တြိဂံသဘောအရ tan φ = opposite / adjacent = aT / ac ဖြစ်ပါသည်။"
+                explanation: "FN sinθ = mv²/r နှင့် FN cosθ = mg တို့ကို အချိုးချလိုက်ပါက tan θ = v² / (rg) ရရှိပြီး v = √(rg tan θ) ဖြစ်ပါသည်။"
             }
         ];
 
@@ -1113,22 +1174,22 @@
         }
 
         // ==========================================
-        // 5. ARTICLE TEMPLATES (OVERVIEW + 1.1 - 1.3 + WORKED)
+        // 5. ARTICLE TEMPLATES (OVERVIEW + 2.1 + BANKING + 2.2 + WORKED)
         // ==========================================
         const ARTICLES = {
             'overview': {
-                badge: 'Chapter 1 Master Formula Table',
-                title: 'Rotational Motion ပုံသေနည်းဇယားချုပ်နှင့် အနှစ်ချုပ်',
-                subtitle: 'Angular Kinematics Equations၊ Linear-Angular ဆက်သွယ်ချက်များနှင့် Centripetal / Resultant Acceleration ဇယားချုပ်',
+                badge: 'Chapter 2 Master Formula Table',
+                title: 'Forces in Circular Motion ပုံသေနည်းဇယားချုပ်နှင့် အနှစ်ချုပ်',
+                subtitle: 'Centripetal Force ပုံသေနည်းများ၊ Banking of Roads၊ Vertical Circle Tension နှင့် Centrifugal Devices နှိုင်းယှဉ်ချက်',
                 html: `
                     <!-- Master Formula Summary Table -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                             <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Grade 12 Physics — Chapter 1</span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900">လည်ပတ်ရွေ့လျားမှု ပုံသေနည်းများ နှိုင်းယှဉ်ဇယားချုပ် (Exam Must-Know)</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Grade 12 Physics — Chapter 2</span>
+                                <h3 class="text-lg sm:text-xl font-bold text-slate-900">စက်ဝိုင်းပတ်ရွေ့လျားမှု အားများ ပုံသေနည်းဇယားချုပ် (Exam Must-Know)</h3>
                             </div>
-                            <span class="text-xs px-3 py-1 rounded-full bg-indigo-100 text-indigo-900 font-semibold self-start">Articles 1.1 – 1.3 Summary</span>
+                            <span class="text-xs px-3 py-1 rounded-full bg-indigo-100 text-indigo-900 font-semibold self-start">Articles 2.1 – 2.2 Summary</span>
                         </div>
 
                         <div class="overflow-x-auto rounded-2xl border border-slate-200">
@@ -1136,524 +1197,385 @@
                                 <thead>
                                     <tr class="bg-slate-900 text-white">
                                         <th class="p-3.5">အကြောင်းအရာ (Topic)</th>
-                                        <th class="p-3.5">Linear Formula</th>
-                                        <th class="p-3.5">Rotational / Angular Formula</th>
-                                        <th class="p-3.5">SI Unit & မှတ်ချက်</th>
+                                        <th class="p-3.5">Formula / Equation</th>
+                                        <th class="p-3.5">SI Unit & ရှင်းလင်းချက်</th>
                                     </tr>
                                 </thead>
                                 <tbody class="divide-y divide-slate-200 bg-white">
                                     <tr>
-                                        <td class="p-3.5 font-bold text-slate-900">1. Angular Velocity ($\omega$)</td>
-                                        <td class="p-3.5">$v = \frac{\Delta s}{\Delta t}$</td>
-                                        <td class="p-3.5 font-semibold text-indigo-700">$\omega = \frac{\Delta \theta}{\Delta t} = \frac{2\pi}{T} = 2\pi f$</td>
-                                        <td class="p-3.5 text-slate-600">$\text{rad s}^{-1}$ ($1\text{ rev} = 2\pi\text{ rad}$)</td>
+                                        <td class="p-3.5 font-bold text-slate-900">1. Centripetal Force ($F_c$)</td>
+                                        <td class="p-3.5 font-semibold text-indigo-700">$F_c = m a_c = \frac{mv^2}{r} = m r \omega^2$</td>
+                                        <td class="p-3.5 text-slate-600">$\text{N}$ (ဗဟိုချက်သို့ အမြဲဦးတည်သည်)</td>
                                     </tr>
                                     <tr class="bg-slate-50/70">
-                                        <td class="p-3.5 font-bold text-slate-900">2. Angular Acceleration ($\alpha$)</td>
-                                        <td class="p-3.5">$a = \frac{v - v_0}{t}$</td>
-                                        <td class="p-3.5 font-semibold text-indigo-700">$\alpha = \frac{\omega - \omega_0}{t}$</td>
-                                        <td class="p-3.5 text-slate-600">$\text{rad s}^{-2}$ (ကိန်းသေအရှိန်)</td>
+                                        <td class="p-3.5 font-bold text-slate-900">2. Unbanked Curved Road</td>
+                                        <td class="p-3.5 font-semibold text-indigo-700">$F_f = \frac{mv^2}{r}$</td>
+                                        <td class="p-3.5 text-slate-600">ပွတ်မှုအား ($F_f$) က $F_c$ ကို ပေးသည်</td>
                                     </tr>
                                     <tr>
-                                        <td class="p-3.5 font-bold text-slate-900">3. Kinematic Equation (I)</td>
-                                        <td class="p-3.5">$v = v_0 + at$</td>
-                                        <td class="p-3.5 font-semibold text-indigo-700">$\omega = \omega_0 + \alpha t$</td>
-                                        <td class="p-3.5 text-slate-600">$\theta$ မပါဝင်သော ပုံသေနည်း</td>
+                                        <td class="p-3.5 font-bold text-slate-900">3. Banking of Roads</td>
+                                        <td class="p-3.5 font-semibold text-emerald-700">$F_N\sin\theta = \frac{mv^2}{r}, \quad F_N\cos\theta = mg \;\Rightarrow\; \tan\theta = \frac{v^2}{rg}$</td>
+                                        <td class="p-3.5 text-slate-600">$\theta$ = angle of banking, $v = \sqrt{rg\tan\theta}$</td>
                                     </tr>
                                     <tr class="bg-slate-50/70">
-                                        <td class="p-3.5 font-bold text-slate-900">4. Kinematic Equation (II)</td>
-                                        <td class="p-3.5">$s = v_0 t + \frac{1}{2}at^2$</td>
-                                        <td class="p-3.5 font-semibold text-indigo-700">$\theta = \omega_0 t + \frac{1}{2}\alpha t^2$</td>
-                                        <td class="p-3.5 text-slate-600">$\omega$ မပါဝင်သော ပုံသေနည်း</td>
+                                        <td class="p-3.5 font-bold text-slate-900">4. Breaking Strength (Horizontal)</td>
+                                        <td class="p-3.5 font-semibold text-indigo-700">$T_{\max} = \frac{m v_{\max}^2}{r} \;\Rightarrow\; v_{\max} = \sqrt{\frac{r T_{\max}}{m}}$</td>
+                                        <td class="p-3.5 text-slate-600">ကြိုးမပြတ်ဘဲ လှည့်နိုင်သော အမြင့်ဆုံးအလျင်</td>
                                     </tr>
                                     <tr>
-                                        <td class="p-3.5 font-bold text-slate-900">5. Kinematic Equation (III)</td>
-                                        <td class="p-3.5">$v^2 = v_0^2 + 2as$</td>
-                                        <td class="p-3.5 font-semibold text-indigo-700">$\omega^2 = \omega_0^2 + 2\alpha\theta$</td>
-                                        <td class="p-3.5 text-slate-600">$t$ မပါဝင်သော ပုံသေနည်း</td>
+                                        <td class="p-3.5 font-bold text-slate-900">5. Vertical Circle (Bottom)</td>
+                                        <td class="p-3.5 font-semibold text-rose-700">$F_c = T - w \;\Rightarrow\; T = \frac{mv^2}{r} + mg$</td>
+                                        <td class="p-3.5 text-slate-600">အနိမ့်ဆုံးအမှတ် (Tension အများဆုံး)</td>
                                     </tr>
                                     <tr class="bg-slate-50/70">
-                                        <td class="p-3.5 font-bold text-slate-900">6. Linear & Angular Links</td>
-                                        <td class="p-3.5">$s,\; v,\; a_T$</td>
-                                        <td class="p-3.5 font-semibold text-emerald-700">$s = r\theta, \quad v = r\omega, \quad a_T = r\alpha$</td>
-                                        <td class="p-3.5 text-slate-600">$\theta, \omega, \alpha$ သည် $\text{rad}$ ဖြစ်ရမည်</td>
-                                    </tr>
-                                    <tr>
-                                        <td class="p-3.5 font-bold text-slate-900">7. Centripetal & Resultant</td>
-                                        <td class="p-3.5">$a_c = \frac{v^2}{r}$</td>
-                                        <td class="p-3.5 font-semibold text-rose-700">$a_c = r\omega^2, \quad a = \sqrt{a_c^2 + a_T^2}, \quad \tan\phi = \frac{a_T}{a_c}$</td>
-                                        <td class="p-3.5 text-slate-600">$\text{m s}^{-2}$ ($\vec{a}_c \perp \vec{a}_T$)</td>
+                                        <td class="p-3.5 font-bold text-slate-900">6. Vertical Circle (Top & $v_{\min}$)</td>
+                                        <td class="p-3.5 font-semibold text-rose-700">$F_c = T + w \;\Rightarrow\; \text{At } T=0,\; v_{\min} = \sqrt{rg}$</td>
+                                        <td class="p-3.5 text-slate-600">အမြင့်ဆုံးအမှတ် (Tension အနည်းဆုံး)</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
                         <p class="myanmar-text text-xs text-slate-600">
-                            💡 <strong>Unit ပြောင်းလဲနည်း မှတ်သားရန်:</strong> ပုစ္ဆာများတွင် <strong>rev/min (rpm)</strong> ဖြင့် ပေးထားပါက $\omega = \frac{2\pi \times \text{rpm}}{60}\text{ rad s}^{-1}$ ဖြင့် SI Unit သို့ အရင်ပြောင်းပြီးမှ တွက်ချက်ရပါမည်။
+                            💡 <strong>Unit ပြောင်းလဲနည်း မှတ်သားရန်:</strong> ပုစ္ဆာများတွင် အမြန်နှုန်းကို $\text{km h}^{-1}$ ဖြင့်ပေးထားပါက $\frac{1000}{3600} = \frac{5}{18}$ ဖြင့် မြှောက်၍ $\text{m s}^{-1}$ သို့ ပြောင်းရမည်။ လည်ပတ်နှုန်းကို <strong>rps</strong> ဖြင့်ပေးပါက $\omega = 2\pi \times \text{rps}$ ဖြင့် $\text{rad s}^{-1}$ သို့ ပြောင်းရမည်။
                         </p>
                     </div>
 
                     <!-- Quick Navigation Cards -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
-                        <h3 class="text-lg font-bold text-slate-900">🧠 Chapter 1 အပိုင်းတစ်ခုချင်းစီသို့ အမြန်သွားရန်</h3>
+                        <h3 class="text-lg font-bold text-slate-900">🧠 Chapter 2 အပိုင်းတစ်ခုချင်းစီသို့ အမြန်သွားရန်</h3>
                         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-                            <button onclick="selectArticle('1.1')" class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-left hover:bg-indigo-100 transition">
-                                <div class="font-bold text-indigo-950 text-sm">1.1 Angular Kinematics →</div>
-                                <p class="text-indigo-800 mt-1">Rigid Body နှင့် Circular Motion 3D နှိုင်းယှဉ်ချက်၊ ကိန်းသေအရှိန် ညီမျှခြင်းများ</p>
+                            <button onclick="selectArticle('2.1')" class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-left hover:bg-indigo-100 transition">
+                                <div class="font-bold text-indigo-950 text-sm">2.1 Centripetal Forces →</div>
+                                <p class="text-indigo-800 mt-1">ဗဟိုချဉ်းအား ($F_c = mv^2/r$) နှင့် ၎င်းကိုဖြစ်စေသော အား (၆) မျိုး 3D</p>
                             </button>
-                            <button onclick="selectArticle('1.2')" class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-left hover:bg-emerald-100 transition">
-                                <div class="font-bold text-emerald-950 text-sm">1.2 Linear Relations →</div>
-                                <p class="text-emerald-800 mt-1">3D Tangential Vectors ($v = r\omega, a_T = r\alpha$) နှင့် Right-Hand Rule</p>
+                            <button onclick="selectArticle('banking')" class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-left hover:bg-emerald-100 transition">
+                                <div class="font-bold text-emerald-950 text-sm">Banking & Vertical →</div>
+                                <p class="text-emerald-800 mt-1">လမ်းစောင်းထောင့် ($\tan\theta = v^2/rg$) နှင့် Vertical Circle Tension 3D</p>
                             </button>
-                            <button onclick="selectArticle('1.3')" class="p-4 rounded-2xl bg-rose-50 border border-rose-200 text-left hover:bg-rose-100 transition">
-                                <div class="font-bold text-rose-950 text-sm">1.3 Centripetal Accel →</div>
-                                <p class="text-rose-800 mt-1">Uniform vs Nonuniform Circular Motion 3D နှင့် Resultant Acceleration</p>
+                            <button onclick="selectArticle('2.2')" class="p-4 rounded-2xl bg-rose-50 border border-rose-200 text-left hover:bg-rose-100 transition">
+                                <div class="font-bold text-rose-950 text-sm">2.2 Centrifugal Force →</div>
+                                <p class="text-rose-800 mt-1">Centripetal vs Centrifugal နှိုင်းယှဉ်ချက်နှင့် Centrifuge 3D</p>
                             </button>
                             <button onclick="selectArticle('worked')" class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-left hover:bg-amber-100 transition">
                                 <div class="font-bold text-amber-950 text-sm">Solver, Q&A & Quiz →</div>
-                                <p class="text-amber-800 mt-1">Rotational Kinematics တွက်ချက်စက်၊ စာမေးပွဲပုစ္ဆာများနှင့် Quiz</p>
+                                <p class="text-amber-800 mt-1">Circular Force တွက်ချက်စက်၊ စာမေးပွဲပုစ္ဆာများနှင့် Quiz</p>
                             </button>
                         </div>
                     </div>
 
                     <!-- Page-by-page Guide Grid -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 space-y-4 myanmar-text">
-                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">📖 Chapter 1 ကို စာမျက်နှာအလိုက် ရှင်းလင်းချက် (ဘာတွေပါပြီး ဘာတွေပြောထားလဲ)</h3>
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900">📖 Chapter 2 ကို စာမျက်နှာအလိုက် ရှင်းလင်းချက် (ဘာတွေပါပြီး ဘာတွေပြောထားလဲ)</h3>
                         <div class="grid md:grid-cols-2 gap-4">
                             <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200 space-y-1.5">
                                 <div class="font-bold text-indigo-950 text-base">၁။ Master Formula Table (ဤစာမျက်နှာ)</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">မျဉ်းဖြောင့်ရွေ့လျားမှု (Linear Motion) နှင့် လည်ပတ်ရွေ့လျားမှု (Rotational Motion) ပုံသေနည်း (၇) ခုလုံးကို တစ်နေရာတည်း ယှဉ်တွဲဖော်ပြထားသည်။ SI Unit (rad, rad/s, rad/s²) ပြောင်းလဲပုံကို အထူးဂရုပြုရမည်။</p>
+                                <p class="text-slate-700 text-sm leading-relaxed">Chapter 2 တစ်ခုလုံးရှိ အဓိကပုံသေနည်း (၆) ခုကို စုစည်းပေးထားသည်။ အထူးသဖြင့် $\text{km h}^{-1}$ နှင့် $\text{rps}$ ယူနစ်ပြောင်းလဲပုံများကို သတိပြုရမည်။</p>
                             </div>
                             <div class="p-5 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-1.5">
-                                <div class="font-bold text-sky-950 text-base">၂။ Article 1.1 — Constant Angular Acceleration</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">Circular motion နှင့် Rotational motion ကွာခြားချက်၊ Rigid body သဘောတရားနှင့် ကိန်းသေထောင့်ပြောင်းနှုန်းအရှိန် ($\alpha$) ရှိသော 3D မြင်ကွင်းကို အရှိန်တင်/လျှော့ စမ်းသပ်နိုင်သည်။</p>
+                                <div class="font-bold text-sky-950 text-base">၂။ Article 2.1 — Forces Causing Centripetal Acceleration</div>
+                                <p class="text-slate-700 text-sm leading-relaxed">စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း ရွေ့လျားရန် ဗဟိုချဉ်းအား ($F_c$) လိုအပ်ပုံနှင့် Tension, Gravity, Electric, Friction, Normal, Lift အား (၆) မျိုးက $F_c$ အဖြစ် ဆောင်ရွက်ပုံကို 3D ဖြင့် ပြထားသည်။</p>
                             </div>
                             <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
-                                <div class="font-bold text-emerald-950 text-base">၃။ Article 1.2 — Linear & Angular Relations</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">ဝင်ရိုးမှ အကွာအဝေး ($r$) ကွာခြားမှုကြောင့် Tangential velocity ($v = r\omega$) နှင့် Tangential acceleration ($a_T = r\alpha$) ပြောင်းလဲပုံနှင့် Right-Hand Rule ဖြင့် $\vec{\omega}, \vec{\alpha}$ ဦးတည်ရာ ရှာပုံကို 3D ဖြင့် ပြထားသည်။</p>
+                                <div class="font-bold text-emerald-950 text-base">၃။ Banking of Roads & Vertical Circle</div>
+                                <p class="text-slate-700 text-sm leading-relaxed">ကားလမ်းကွေ့များတွင် လမ်းစောင်းထောင့် $\tan\theta = v^2/rg$ တွက်ထုတ်ပုံနှင့် ဒေါင်လိုက်စက်ဝိုင်း (Vertical Circle) ၏ အပေါ်ဆုံးနှင့် အောက်ဆုံးအမှတ်ရှိ ကြိုးတင်းအား ($T$) များကို 3D Free-Body Diagram ဖြင့် ရှင်းပြထားသည်။</p>
                             </div>
                             <div class="p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-1.5">
-                                <div class="font-bold text-rose-950 text-base">၄။ Article 1.3 — Centripetal Acceleration</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">Uniform circular motion တွင် $\vec{a}_c$ တစ်ခုတည်းသာရှိပုံနှင့် Nonuniform circular motion တွင် $\vec{a}_c$ နှင့် $\vec{a}_T$ ပေါင်းစပ်၍ ရလဒ်အရှိန် $\vec{a}$ နှင့် ထောင့် $\phi$ ဖြစ်ပေါ်ပုံကို 3D Vectors များဖြင့် ရှင်းပြထားသည်။</p>
+                                <div class="font-bold text-rose-950 text-base">၄။ Article 2.2 — Centripetal & Centrifugal Forces</div>
+                                <p class="text-slate-700 text-sm leading-relaxed">Centripetal force (အားအစစ်) နှင့် Centrifugal force (Inertia ကြောင့် ခံစားရသော apparent force) ကွာခြားချက်နှင့် Centrifuge, Washing machine, Centrifugal pump, Governor တို့၏ လုပ်ဆောင်ပုံကို ဖော်ပြထားသည်။</p>
                             </div>
                             <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-1.5">
-                                <div class="font-bold text-amber-950 text-base">၅။ Kinematics Solver & Exam Q&A</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">$\omega_0, \alpha, t, r$ တန်ဖိုးများ ထည့်သွင်းရုံဖြင့် $\omega, \theta, v, a_T, a_c, a, \phi$ အားလုံးကို ချက်ချင်းတွက်ပေးသော Simulator၊ စာမေးပွဲပုစ္ဆာတွက်နည်းများနှင့် Self-Check Quiz ပါဝင်သည်။</p>
+                                <div class="font-bold text-amber-950 text-base">၅။ Circular Force Solver & Exam Q&A</div>
+                                <p class="text-slate-700 text-sm leading-relaxed">$m, r, v$ တန်ဖိုးများ ထည့်သွင်းရုံဖြင့် $F_c$, Safe banking angle $\theta$, Bottom/Top Tension နှင့် $v_{\min}$ တို့ကို ချက်ချင်းတွက်ပေးသော Simulator၊ စာမေးပွဲပုစ္ဆာတွက်နည်းများနှင့် Quiz ပါဝင်သည်။</p>
                             </div>
                             <div class="p-5 rounded-2xl bg-slate-50/70 border border-slate-200 space-y-1.5">
-                                <div class="font-bold text-slate-950 text-base">🔑 Chapter 1 တစ်ခုလုံး၏ အဓိကစိတ်ကူး</div>
-                                <p class="text-slate-700 text-sm leading-relaxed">Linear kinematics ($s, v, a$) ပုံသေနည်းများတွင် $(\theta, \omega, \alpha)$ အစားထိုးရုံဖြင့် Angular kinematics ရရှိပြီး၊ အချင်းဝက် $r$ ဖြင့် မြှောက်လိုက်လျှင် Tangential တန်ဖိုးများ ($s=r\theta, v=r\omega, a_T=r\alpha$) သို့ ပြန်ရောက်သွားသည်။</p>
+                                <div class="font-bold text-slate-950 text-base">🔑 Chapter 2 တစ်ခုလုံး၏ အဓိကစိတ်ကူး</div>
+                                <p class="text-slate-700 text-sm leading-relaxed">Centripetal force သည် သီးခြားအားအသစ်တစ်မျိုး မဟုတ်ပါ။ Tension, Gravity, Friction သို့မဟုတ် $F_N\sin\theta$ ကဲ့သို့သော တကယ့်အားများက ဗဟိုချက်သို့ ဦးတည်သက်ရောက်ခြင်းကိုပင် Centripetal force ဟု ခေါ်ဆိုခြင်း ဖြစ်သည်။</p>
                             </div>
                         </div>
                     </div>
                 `
             },
 
-            '1.1': {
-                badge: 'Article 1.1',
-                title: '1.1 Rotational Motion Under Constant Angular Acceleration',
-                subtitle: 'ကိန်းသေ ထောင့်ပြောင်းနှုန်းအရှိန်ဖြင့် လည်ပတ်ရွေ့လျားခြင်း (Rigid Body & 3D Kinematics)',
+            '2.1': {
+                badge: 'Article 2.1',
+                title: '2.1 Forces Causing Centripetal Acceleration',
+                subtitle: 'ဗဟိုချဉ်းအရှိန် ဖြစ်ပေါ်စေသော အားများနှင့် ဗဟိုချဉ်းအား (Fc) ဖြစ်ပေါ်စေသည့် အား (၆) မျိုး',
                 html: `
-                    <!-- Interactive 3D Lab 1.1 -->
+                    <!-- Interactive 3D Lab 2.1 -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                             <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Interactive 3D Lab 1.1</span>
-                                <h3 class="text-lg font-bold text-slate-900">Rigid Body Rotation vs. Circular Orbit (3D)</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Interactive 3D Lab 2.1</span>
+                                <h3 class="text-lg font-bold text-slate-900">Centripetal Force ($F_c = \frac{mv^2}{r}$) & Real-World Force Providers</h3>
                             </div>
-                            <div class="flex gap-1.5 bg-slate-100 p-1 rounded-xl">
-                                <button id="sim1-mode-rot" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition">Rotational Motion</button>
-                                <button id="sim1-mode-cir" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition" style="color:#334155;">Circular Motion</button>
+                            <div class="flex flex-wrap gap-1.5 bg-slate-100 p-1 rounded-xl">
+                                <button data-mode="tension" class="sim21-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition">1. Tension (T)</button>
+                                <button data-mode="gravity" class="sim21-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-white transition">2. Gravity (FG)</button>
+                                <button data-mode="friction" class="sim21-mode-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-white transition">3. Friction (Ff)</button>
                             </div>
                         </div>
 
-                        <div id="viewer-1-1" class="canvas-container"></div>
+                        <div id="viewer-2-1" class="canvas-container"></div>
 
-                        <!-- Controls -->
-                        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                            <div class="sm:col-span-7 flex flex-col gap-1">
-                                <div class="flex justify-between text-xs text-slate-300">
-                                    <label for="sim1-alpha-slider">Angular Acceleration ($\alpha$):</label>
-                                    <span id="sim1-slider-label" class="font-mono text-amber-300">+0.20 rad/s² (Speeding up)</span>
+                        <!-- Sliders -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                            <div>
+                                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                                    <label for="sim21-m-slider">Mass ($m$):</label>
+                                    <span id="sim21-m-val" class="font-mono text-amber-300">2.0 kg</span>
                                 </div>
-                                <input id="sim1-alpha-slider" type="range" min="-1.0" max="1.0" step="0.1" value="0.2" class="w-full accent-indigo-500 cursor-pointer">
+                                <input id="sim21-m-slider" type="range" min="0.5" max="5.0" step="0.5" value="2.0" class="w-full accent-amber-500 cursor-pointer">
                             </div>
-                            <div class="sm:col-span-5 flex items-center justify-end gap-2">
-                                <button id="sim1-toggle-btn" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow-xs">
-                                    Pause
-                                </button>
-                                <button id="sim1-reset-btn" class="px-4 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition">
-                                    Reset
-                                </button>
+                            <div>
+                                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                                    <label for="sim21-v-slider">Speed ($v$):</label>
+                                    <span id="sim21-v-val" class="font-mono text-emerald-300">4.0 m/s</span>
+                                </div>
+                                <input id="sim21-v-slider" type="range" min="1.0" max="8.0" step="0.5" value="4.0" class="w-full accent-emerald-500 cursor-pointer">
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs text-slate-300 mb-1">
+                                    <label for="sim21-r-slider">Radius ($r$):</label>
+                                    <span id="sim21-r-val" class="font-mono text-sky-300">2.2 m</span>
+                                </div>
+                                <input id="sim21-r-slider" type="range" min="1.2" max="3.0" step="0.2" value="2.2" class="w-full accent-sky-500 cursor-pointer">
                             </div>
                         </div>
                     </div>
 
-                    <!-- Concept Cards & Kinematic Table -->
+                    <!-- Definitions & 6 Forms of Forces -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
                         <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2.5">
-                            <span class="w-8 h-8 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm font-bold">1.1</span>
-                            Circular Motion, Rotational Motion နှင့် Rigid Body သဘောတရား
+                            <span class="w-8 h-8 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm font-bold">2.1</span>
+                            Centripetal Force (ဗဟိုချဉ်းအား) နှင့် ၎င်းကိုပေးစွမ်းသော အား (၆) မျိုး
                         </h3>
 
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 myanmar-text">
-                            <div class="p-5 rounded-2xl bg-sky-50/70 border border-sky-200">
-                                <div class="flex items-center gap-2.5 mb-2">
-                                    <span class="w-7 h-7 rounded-lg bg-sky-600 text-white flex items-center justify-center font-bold text-xs">1</span>
-                                    <h4 class="font-bold text-slate-900">Circular Motion (စက်ဝိုင်းပတ်ရွေ့လျားမှု)</h4>
-                                </div>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    အရာဝတ္ထုတစ်ခုက ပြင်ပဗဟိုချက်တစ်ခုကို ပတ်၍ စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း ရွေ့လျားခြင်း ဖြစ်ပါတယ်။
-                                    <span class="block mt-2 text-xs font-medium text-sky-900 bg-sky-100/80 px-3 py-1.5 rounded-xl">
-                                        ဥပမာ - ကမ္ဘာကို ပတ်နေသော ဂြိုဟ်တု (Satellite)
-                                    </span>
-                                </p>
-                            </div>
-
-                            <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200">
-                                <div class="flex items-center gap-2.5 mb-2">
-                                    <span class="w-7 h-7 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-xs">2</span>
-                                    <h4 class="font-bold text-slate-900">Rotational Motion (လည်ပတ်ရွေ့လျားမှု)</h4>
-                                </div>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    အရာဝတ္ထုတစ်ခုက မိမိ၏ ဝင်ရိုး (axis) တစ်ခုကို ဗဟိုပြု၍ လည်ပတ်နေခြင်း ဖြစ်ပါတယ်။
-                                    <span class="block mt-2 text-xs font-medium text-indigo-900 bg-indigo-100/80 px-3 py-1.5 rounded-xl">
-                                        ဥပမာ - ကမ္ဘာမိမိဝင်ရိုးပေါ် လည်ပတ်ခြင်း၊ ပန်ကာဒလက်၊ ချားရဟတ်
-                                    </span>
-                                </p>
-                            </div>
-
-                            <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
-                                <h4 class="font-bold text-slate-900 mb-1.5">Rigid Body (ပုံသဏ္ဌာန်မပြောင်းလဲသော အရာဝတ္ထု)</h4>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    မည်သို့ပင် ရွေ့လျားစေကာမူ အရာဝတ္ထုအတွင်းရှိ အမှုန် (particles) နှစ်ခုကြား အကွာအဝေး အမြဲတမ်း ကိန်းသေရှိနေပြီး ပုံပျက်ခြင်း မရှိသော အရာဝတ္ထု ဖြစ်ပါတယ်။ Rigid body တစ်ခု လည်ပတ်သောအခါ အမှုန်အားလုံးသည် <strong>ဘုံဝင်ရိုး (common axis)</strong> တစ်ခုတည်းကို ဗဟိုပြု၍ တူညီသော ထောင့်ပြောင်းနှုန်း ($\theta, \omega, \alpha$) ဖြင့် ရွေ့လျားကြပါတယ်။
-                                </p>
-                            </div>
-
-                            <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200">
-                                <h4 class="font-bold text-slate-900 mb-1.5">Constant Angular Acceleration ($\alpha$)</h4>
-                                <p class="text-sm text-slate-700 leading-relaxed">
-                                    လည်ပတ်နေသော အရာဝတ္ထုတစ်ခု အရှိန်မြန်လာခြင်း (speed up) သို့မဟုတ် နှေးသွားခြင်း (slow down) ဖြစ်ပေါ်သည့်အခါ ထောင့်ပြောင်းနှုန်းအလျင် ($\omega$) ပြောင်းလဲသွားပါတယ်။ ထို $\omega$ ပြောင်းလဲနှုန်းသည် အချိန်နှင့်အမျှ တသမတ်တည်း (constant rate) ဖြစ်နေပါက ထောင့်ပြောင်းနှုန်းအရှိန် ($\alpha$) ကိန်းသေဖြစ်နေသည်ဟု ခေါ်ပါတယ်။
-                                </p>
+                        <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200 myanmar-text space-y-2">
+                            <h4 class="font-bold text-indigo-950 text-base">Centripetal Force (ဗဟိုချဉ်းအား) အဓိပ္ပာယ်</h4>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                Newton's second law ($F_{\text{net}} = ma$) အရ အရာဝတ္ထုတစ်ခု စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း ရွေ့လျားနေစဉ် ဗဟိုချဉ်းအရှိန် ($\vec{a}_c$) ဖြစ်ပေါ်စေရန် စက်ဝိုင်း၏ ဗဟိုချက် (centre) ဆီသို့ အမြဲဦးတည်သက်ရောက်နေသော အသားတင်အား (net force) ကို <strong>Centripetal Force ($\vec{F}_c$)</strong> ဟု ခေါ်ပါတယ်။ Centripetal force မရှိပါက Newton's first law အရ အရာဝတ္ထုသည် မျဉ်းဖြောင့် (tangent) အတိုင်း လွင့်ထွက်သွားမည် ဖြစ်ပါတယ်။
+                            </p>
+                            <div class="bg-white p-3.5 rounded-xl border border-indigo-200 text-center font-semibold text-indigo-950">
+                                $$F_c = m a_c = \frac{m v^2}{r} = m r \omega^2$$
                             </div>
                         </div>
 
-                        <!-- Kinematic Equations Table -->
-                        <div class="space-y-2.5">
-                            <h4 class="text-base sm:text-lg font-bold text-slate-900">ကိန်းသေ ထောင့်ပြောင်းနှုန်းအရှိန် ညီမျှခြင်းများ (Kinematic Equations)</h4>
-                            <div class="overflow-x-auto rounded-2xl border border-slate-200">
-                                <table class="w-full text-sm text-left">
-                                    <thead class="bg-slate-900 text-white font-bold">
-                                        <tr>
-                                            <th class="py-3 px-4">Linear Motion (မျဉ်းဖြောင့်ရွေ့လျားမှု)</th>
-                                            <th class="py-3 px-4">Angular Motion (လည်ပတ်ရွေ့လျားမှု)</th>
-                                            <th class="py-3 px-4">Missing Quantity</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody class="divide-y divide-slate-200 bg-white">
-                                        <tr>
-                                            <td class="py-3 px-4 font-medium">$v = v_0 + at$</td>
-                                            <td class="py-3 px-4 bg-indigo-50/40 font-semibold text-indigo-950">$\omega = \omega_0 + \alpha t$</td>
-                                            <td class="py-3 px-4 text-slate-500 text-xs">$\theta$ (Angular displacement)</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="py-3 px-4 font-medium">$s = v_0 t + \frac{1}{2}at^2$</td>
-                                            <td class="py-3 px-4 bg-indigo-50/40 font-semibold text-indigo-950">$\theta = \omega_0 t + \frac{1}{2}\alpha t^2$</td>
-                                            <td class="py-3 px-4 text-slate-500 text-xs">$\omega$ (Final angular velocity)</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="py-3 px-4 font-medium">$v^2 = v_0^2 + 2as$</td>
-                                            <td class="py-3 px-4 bg-indigo-50/40 font-semibold text-indigo-950">$\omega^2 = \omega_0^2 + 2\alpha \theta$</td>
-                                            <td class="py-3 px-4 text-slate-500 text-xs">$t$ (Time)</td>
-                                        </tr>
-                                        <tr>
-                                            <td class="py-3 px-4 font-medium">$\bar{v} = \frac{v + v_0}{2}$</td>
-                                            <td class="py-3 px-4 bg-indigo-50/40 font-semibold text-indigo-950">$\bar{\omega} = \frac{\omega + \omega_0}{2}$</td>
-                                            <td class="py-3 px-4 text-slate-500 text-xs">$\alpha$ (Angular acceleration)</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-900">Different Forms of Forces Providing Centripetal Force (အား ၆ မျိုး)</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 myanmar-text">
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800">1. Tension Force ($T$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">ကြိုးစွန်းတွင် အရာဝတ္ထုတစ်ခုချည်၍ အလျားလိုက် စက်ဝိုင်းပတ်လှည့်သောအခါ ကြိုးတင်းအား ($T$) သည် ဗဟိုချဉ်းအား အဖြစ် ဆောင်ရွက်သည် ($F_c = T$)။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800">2. Gravitational Force ($F_G$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">နေကို ကမ္ဘာပတ်ခြင်း၊ ကမ္ဘာကို လနှင့် ဂြိုဟ်တုများပတ်ခြင်းတွင် ဒြပ်ဆွဲအား ($F_G$) သည် ဗဟိုချဉ်းအား ဖြစ်သည် ($F_c = F_G$)။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">3. Electric Force ($F_e$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">အက်တမ်တစ်ခုအတွင်း နျူကလိယကို အီလက်ထရွန် လှည့်ပတ်ရာတွင် Coulomb ဆွဲငင်အား ($F_e$) က ဗဟိုချဉ်းအား ပေးသည် ($F_c = F_e$)။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800">4. Frictional Force ($F_f$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">မြေပြင်ညီ လမ်းကွေ့ (unbanked road) ပေါ်တွင် ကားကွေ့သောအခါ တာယာနှင့်လမ်းကြား ပွတ်မှုအား ($F_f$) က ဗဟိုချဉ်းအား ပေးသည် ($F_c = F_f$)။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">5. Normal Force ($F_N \sin\theta$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">စောင်းထားသော လမ်းကွေ့ (banked road) ပေါ်တွင် တုံ့ပြန်အား ($F_N$) ၏ အလျားလိုက်အစိတ်အပိုင်း $F_N \sin\theta$ သည် ဗဟိုချဉ်းအား ဖြစ်သည် ($F_c = F_N \sin\theta$)။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-1.5">
+                                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-violet-100 text-violet-800">6. Upward Thrust / Lift ($F_{Lx}$)</span>
+                                <p class="text-xs sm:text-sm text-slate-700">လေယာဉ်ပျံ တောင်ပံစောင်း၍ ကွေ့သောအခါ ပင့်တင်အား ($F_L$) ၏ အလျားလိုက်အစိတ်အပိုင်း $F_L \sin\theta$ က ဗဟိုချဉ်းအား ဖြစ်သည် ($F_c = F_{Lx}$)။</p>
                             </div>
                         </div>
                     </div>
                 `,
-                onMount: () => setupSim1()
+                onMount: () => setupSim2_1()
             },
 
-            '1.2': {
-                badge: 'Article 1.2',
-                title: '1.2 Relations Between Linear and Angular Quantities',
-                subtitle: 'မျဉ်းဖြောင့်ဆိုင်ရာ တန်ဖိုးများနှင့် ထောင့်ပြောင်းနှုန်းဆိုင်ရာ တန်ဖိုးများ၏ ဆက်သွယ်ချက် (3D Vectors)',
+            'banking': {
+                badge: 'Banking of Roads & Vertical Circle',
+                title: 'Banking of Roads & Motion in a Vertical Circle',
+                subtitle: 'ကားလမ်းကွေ့များ စောင်းထားခြင်း (tan θ = v²/rg) နှင့် ဒေါင်လိုက်စက်ဝိုင်းအတွင်း ကြိုးတင်းအား တွက်ချက်ပုံ',
                 html: `
-                    <!-- Interactive 3D Lab 1.2 -->
+                    <!-- Interactive 3D Lab: Banking & Vertical Circle -->
                     <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                             <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Interactive 3D Lab 1.2</span>
-                                <h3 class="text-lg font-bold text-slate-900">Tangential Vectors ($v = r\omega$) & Right-Hand Rule Axis ($\vec{\omega}, \vec{\alpha}$)</h3>
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Interactive 3D Free-Body Lab</span>
+                                <h3 class="text-lg font-bold text-slate-900">3D Force Vectors: Banked Road vs. Vertical Circle</h3>
                             </div>
-                            <button id="sim2-dir-btn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-cyan-600 hover:bg-cyan-500 text-white transition self-start">
-                                Spin: Counter-Clockwise (CCW)
-                            </button>
+                            <div class="flex gap-1.5 bg-slate-100 p-1 rounded-xl">
+                                <button id="mode-banked-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition">Banking of Roads</button>
+                                <button id="mode-vert-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white transition">Vertical Circle</button>
+                            </div>
                         </div>
 
-                        <div id="viewer-1-2" class="canvas-container"></div>
+                        <div id="viewer-banking" class="canvas-container"></div>
 
-                        <!-- Controls -->
-                        <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                            <div class="flex flex-wrap gap-2">
-                                <button id="sim2-speedup-btn" class="px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold transition">
-                                    Speeding Up ($\vec{\alpha}$ same as $\vec{\omega}$)
-                                </button>
-                                <button id="sim2-slowdown-btn" class="px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition">
-                                    Slowing Down ($\vec{\alpha}$ opposite $\vec{\omega}$)
-                                </button>
+                        <!-- Controls for Banked Road -->
+                        <div id="banked-controls" class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                            <div class="flex justify-between text-xs text-slate-300 mb-1">
+                                <label for="sim-bank-slider">Angle of Banking ($\theta$):</label>
+                                <span id="sim-bank-label" class="font-mono text-emerald-300">θ = 22° (tan θ = v²/rg)</span>
                             </div>
-                            <span id="sim2-status-text" class="text-xs font-medium text-amber-300">
-                                Status: Speeding Up (ω⃗ & α⃗ ဦးတည်ရာတူ)
-                            </span>
+                            <input id="sim-bank-slider" type="range" min="5" max="45" step="1" value="22" class="w-full accent-emerald-500 cursor-pointer">
+                        </div>
+
+                        <!-- Controls for Vertical Circle -->
+                        <div id="vertical-controls" class="hidden flex flex-wrap items-center justify-between gap-2 bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                            <span class="text-xs text-slate-300 font-semibold">စက်ဝိုင်းပတ်လမ်းကြောင်းပေါ်ရှိ တည်နေရာ ရွေးချယ်ပါ:</span>
+                            <div class="flex flex-wrap gap-2">
+                                <button data-pos="bottom" class="vert-pos-btn px-3.5 py-2 rounded-xl bg-rose-600 text-white text-xs font-bold transition">Lowest Point (Bottom)</button>
+                                <button data-pos="side" class="vert-pos-btn px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition">Horizontal Side</button>
+                                <button data-pos="top" class="vert-pos-btn px-3.5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-slate-200 text-xs font-bold transition">Highest Point (Top)</button>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Explanations, Table & SVG Diagram -->
-                    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+                    <!-- Detailed Derivations & Diagrams -->
+                    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6 myanmar-text">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <!-- Banking of Roads Card -->
+                            <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-3">
+                                <h4 class="font-bold text-slate-900 text-base sm:text-lg">1. Banking of Roads (လမ်းစောင်းထားခြင်း)</h4>
+                                <p class="text-sm text-slate-700 leading-relaxed">
+                                    မိုးရွာ၍ လမ်းချော်နေသောအခါ ပွတ်မှုအား ($F_f$) မလုံလောက်သဖြင့် ကားလမ်းချော်ထွက် (skid) နိုင်ပါသည်။ ထို့ကြောင့် ကားလမ်းကွေ့၏ အပြင်ဘက်နှုတ်ခမ်းကို အတွင်းဘက်ထက် မြှင့်တင်တည်ဆောက်ခြင်းကို <strong>Banking of roads</strong> ဟုခေါ်ပြီး အလျားလိုက်မျဉ်းနှင့် လမ်းစောင်းကြားရှိ ထောင့်ကို <strong>Angle of banking ($\theta$)</strong> ဟု ခေါ်ပါတယ်။
+                                </p>
+                                <div class="bg-white p-3.5 rounded-xl border border-emerald-200 text-xs sm:text-sm space-y-1">
+                                    <div>• Horizontal: $F_N \sin\theta = \frac{mv^2}{r}$ &nbsp; --- (Eq. 1)</div>
+                                    <div>• Vertical: &nbsp;&nbsp;&nbsp;$F_N \cos\theta = mg$ &nbsp;&nbsp; --- (Eq. 2)</div>
+                                    <div class="font-bold text-emerald-800 pt-1">$\frac{\text{Eq. 1}}{\text{Eq. 2}} \;\Rightarrow\; \tan\theta = \frac{v^2}{rg} \;\Rightarrow\; v = \sqrt{rg\tan\theta}$</div>
+                                </div>
+                            </div>
+
+                            <!-- Vertical Circle Card -->
+                            <div class="p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-3">
+                                <h4 class="font-bold text-slate-900 text-base sm:text-lg">2. Vertical Circle (ဒေါင်လိုက်စက်ဝိုင်း)</h4>
+                                <p class="text-sm text-slate-700 leading-relaxed">
+                                    ကြိုးဖြင့်ချည်ထားသော အရာဝတ္ထုကို ဒေါင်လိုက်စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း လွှဲသောအခါ နေရာအလိုက် ကြိုးတင်းအား ($T$) ပြောင်းလဲပါတယ်။
+                                </p>
+                                <div class="bg-white p-3.5 rounded-xl border border-rose-200 text-xs sm:text-sm space-y-1.5">
+                                    <div>• <strong>အနိမ့်ဆုံးအမှတ် (Bottom):</strong> $F_c = T - w \;\Rightarrow\; T = \frac{mv^2}{r} + mg$ (အများဆုံး)</div>
+                                    <div>• <strong>အမြင့်ဆုံးအမှတ် (Top):</strong> $F_c = T + w \;\Rightarrow\; T = \frac{mv^2}{r} - mg$ (အနည်းဆုံး)</div>
+                                    <div class="font-bold text-rose-800">• <strong>Minimum speed at top ($T=0$):</strong> $\frac{mv_{\min}^2}{r} = mg \;\Rightarrow\; v_{\min} = \sqrt{rg}$</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                onMount: () => setupSimBanking()
+            },
+
+            '2.2': {
+                badge: 'Article 2.2',
+                title: '2.2 Centripetal and Centrifugal Forces',
+                subtitle: 'ဗဟိုချဉ်းအားနှင့် ဗဟိုခွာအား နှိုင်းယှဉ်ချက်၊ Inertial Reference Frame နှင့် စက်မှုလုပ်ငန်းသုံး ကိရိယာများ',
+                html: `
+                    <!-- Interactive 3D Lab 2.2 -->
+                    <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Interactive 3D Lab 2.2</span>
+                                <h3 class="text-lg font-bold text-slate-900">Laboratory Centrifuge & Sedimentation Principle (3D)</h3>
+                            </div>
+                            <span id="sim22-speed-label" class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-900 font-mono text-xs font-bold self-start">ω = 3.0 rad/s</span>
+                        </div>
+
+                        <div id="viewer-2-2" class="canvas-container"></div>
+
+                        <!-- Slider -->
+                        <div class="bg-slate-900 p-4 rounded-2xl border border-slate-800">
+                            <div class="flex justify-between text-xs text-slate-300 mb-1">
+                                <label for="sim22-speed-slider">Centrifuge Angular Speed ($\omega$):</label>
+                                <span class="text-amber-300">အရှိန်မြှင့်၍ စမ်းသပ်ကြည့်ပါ</span>
+                            </div>
+                            <input id="sim22-speed-slider" type="range" min="0.5" max="6.5" step="0.5" value="3.0" class="w-full accent-indigo-500 cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Comparison Table & Applications -->
+                    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6 myanmar-text">
                         <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2.5">
-                            <span class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm font-bold">1.2</span>
-                            Tangential Quantities ($s, v, a_T$) နှင့် Right-Hand Rule
+                            <span class="w-8 h-8 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-sm font-bold">2.2</span>
+                            Centripetal Force နှင့် Centrifugal Force နှိုင်းယှဉ်ချက်
                         </h3>
 
-                        <p class="text-sm sm:text-base text-slate-700 myanmar-text">
-                            လည်ပတ်နေသော အရာဝတ္ထုတစ်ခုလုံး၏ တစ်ခဏတာ ထောင့်ပြောင်းနှုန်းအလျင် ($\omega$) သည် ၎င်းအရာဝတ္ထုရှိ အမှုန်တိုင်းအတွက် အတူတူပင် ဖြစ်သော်လည်း <strong>ဝင်ရိုးမှ အကွာအဝေး ($r$)</strong> ပေါ် မူတည်၍ မျဉ်းဖြောင့်ဆိုင်ရာ တန်ဖိုးများ (linear quantities) ကွာခြားသွားပါတယ်။
-                        </p>
+                        <div class="p-4 rounded-2xl bg-amber-50 border-l-4 border-amber-500 text-xs sm:text-sm text-amber-950">
+                            <strong>အထူးသတိပြုရန် (Misconception Alert):</strong> ကြိုးဖြင့်လှည့်နေသော ဘောလုံးပေါ်တွင် သက်ရောက်နေသော အားအစစ်မှာ ဗဟိုချက်သို့ ဦးတည်သည့် <strong>Centripetal force</strong> တစ်ခုတည်းသာ ရှိပါသည်။ လက်ပေါ်သို့ ပြန်သက်ရောက်သော reaction force သည် ဘောလုံးပေါ်သက်ရောက်သော centrifugal force မဟုတ်ပါ။ Centrifugal force သည် အားအစစ် (real force) မဟုတ်ဘဲ <strong>Inertia</strong> ကြောင့် အပြင်ဘက်သို့ တွန်းထုတ်ခံရသကဲ့သို့ ခံစားရသော <strong>apparent (fictitious) force</strong> သာ ဖြစ်ပါတယ်။
+                        </div>
 
                         <div class="overflow-x-auto rounded-2xl border border-slate-200">
                             <table class="w-full text-sm text-left">
                                 <thead class="bg-slate-900 text-white font-bold">
                                     <tr>
-                                        <th class="py-3 px-4">Physical Quantity</th>
-                                        <th class="py-3 px-4">Linear</th>
-                                        <th class="py-3 px-4">Angular</th>
-                                        <th class="py-3 px-4">ဆက်သွယ်ချက် ပုံသေနည်း ($\theta, \omega, \alpha$ in rad)</th>
+                                        <th class="py-3 px-4 w-1/2">Centripetal Force (ဗဟိုချဉ်းအား)</th>
+                                        <th class="py-3 px-4 w-1/2">Centrifugal Force (ဗဟိုခွာအား)</th>
                                     </tr>
                                 </thead>
                                 <tbody class="divide-y divide-slate-200 bg-white">
                                     <tr>
-                                        <td class="py-3 px-4 font-semibold text-slate-800">Displacement (အရွေ့)</td>
-                                        <td class="py-3 px-4">$s$</td>
-                                        <td class="py-3 px-4">$\theta$</td>
-                                        <td class="py-3 px-4 bg-emerald-50/40 font-bold text-emerald-950">$s = r\theta$</td>
+                                        <td class="py-3.5 px-4">1. စက်ဝိုင်းပတ်လမ်းကြောင်း၏ <strong>ဗဟိုချက် (centre) သို့</strong> ဦးတည်သက်ရောက်သော <strong>အားအစစ် (Real Force)</strong> ဖြစ်ပါတယ်။</td>
+                                        <td class="py-3.5 px-4">1. အားအစစ် မဟုတ်ပါ (Not a real force)။ <strong>Inertia</strong> ကြောင့် ဗဟိုချက်မှ <strong>အဝေးသို့ (radially away)</strong> တွန်းထုတ်သကဲ့သို့ ခံစားရသော apparent force ဖြစ်ပါတယ်။</td>
+                                    </tr>
+                                    <tr class="bg-slate-50/70">
+                                        <td class="py-3.5 px-4">2. လမ်းကွေ့တွင် ကားကွေ့နိုင်ရန် တာယာနှင့်လမ်းကြား ပွတ်မှုအားက Centripetal force အဖြစ် ထောက်ပံ့ပေးပါတယ်။</td>
+                                        <td class="py-3.5 px-4">2. ကားကွေ့လိုက်သောအခါ ကားအတွင်းရှိ ခရီးသည်များ အပြင်ဘက်သို့ ယိုင်ထွက်သွားသကဲ့သို့ ခံစားရခြင်းမှာ Centrifugal force ကြောင့် ဖြစ်ပါတယ်။</td>
                                     </tr>
                                     <tr>
-                                        <td class="py-3 px-4 font-semibold text-slate-800">Tangential Velocity (ထိမျဉ်းအလျင်)</td>
-                                        <td class="py-3 px-4">$v$</td>
-                                        <td class="py-3 px-4">$\omega$</td>
-                                        <td class="py-3 px-4 bg-emerald-50/40 font-bold text-emerald-950">$v = r\omega$</td>
-                                    </tr>
-                                    <tr>
-                                        <td class="py-3 px-4 font-semibold text-slate-800">Tangential Acceleration (ထိမျဉ်းအရှိန်)</td>
-                                        <td class="py-3 px-4">$a_T$</td>
-                                        <td class="py-3 px-4">$\alpha$</td>
-                                        <td class="py-3 px-4 bg-emerald-50/40 font-bold text-emerald-950">$a_T = r\alpha$</td>
+                                        <td class="py-3.5 px-4">3. ကမ္ဘာကို ပတ်နေသော ဂြိုဟ်တုကို ဒြပ်ဆွဲအား (Centripetal force) က ပတ်လမ်းကြောင်းအတွင်း ထိန်းထားပေးပါတယ်။</td>
+                                        <td class="py-3.5 px-4">3. အဝတ်လျှော်စက် (Washing machine) တွင် ရေစင်အောင် ညှစ်ထုတ်ခြင်း (spin drying) ကို Centrifugal action ဖြင့် ပြုလုပ်ပါတယ်။</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
 
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 myanmar-text">
-                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
-                                <h4 class="font-bold text-slate-900 mb-2">Tangential Quantities ၏ သဘောသဘာဝ</h4>
-                                <ul class="text-sm text-slate-700 space-y-2 list-disc pl-5">
-                                    <li>အမှုန်တစ်ခု၏ မျဉ်းဖြောင့်အလျင် ($v$) သည် စက်ဝိုင်းပတ်လမ်းကြောင်း၏ <strong>ထိမျဉ်း (tangent)</strong> အတိုင်း ဦးတည်နေသောကြောင့် <strong>Tangential Velocity</strong> ဟု ခေါ်ပါတယ်။</li>
-                                    <li>လည်ပတ်မှု အမြန်နှုန်း ($\omega$) ပြောင်းလဲပါက ထိမျဉ်းအလျင် ($v$) ပါ ပြောင်းလဲသွားပြီး <strong>Tangential Acceleration ($a_T$)</strong> ဖြစ်ပေါ်လာပါတယ်။</li>
-                                    <li>ဝင်ရိုးမှ ဝေးလေ ($r$ ကြီးလေ) $v$ နှင့် $a_T$ တန်ဖိုး ပိုကြီးလေ ဖြစ်ပါတယ်။</li>
-                                </ul>
+                        <h4 class="text-base sm:text-lg font-bold text-slate-900">Centrifugal Concept ကို အသုံးပြုထားသော စက်ကိရိယာ (၄) မျိုး</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200">
+                                <div class="font-bold text-indigo-950">1. Centrifuge (အနည်ထိုင်ခွဲထုတ်စက်)</div>
+                                <p class="text-xs sm:text-sm text-slate-700 mt-1">ဓာတ်ခွဲခန်းများတွင် စမ်းသပ်ပြွန်များကို အလွန်လျင်မြန်စွာ လှည့်ပတ်စေခြင်းဖြင့် သိပ်သည်းဆများသော အမှုန်များ အောက်ခြေသို့ အနည်ထိုင်စေပြီး (Sedimentation principle) သိပ်သည်းဆနည်းသော အရည်ကို အပေါ်သို့ ခွဲထုတ်ပေးသည်။</p>
                             </div>
-
-                            <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200">
-                                <h4 class="font-bold text-slate-900 mb-2">Right-Hand Rule & Vector ဦးတည်ရာများ</h4>
-                                <ul class="text-sm text-slate-700 space-y-2 list-disc pl-5">
-                                    <li><strong>$\vec{\omega}$ ဦးတည်ရာ:</strong> ညာဘက်လက်ချောင်းလေးများကို လည်ပတ်ရာ လမ်းကြောင်းအတိုင်း ဆုပ်ကိုင်လိုက်လျှင် <strong>လက်မညွှန်ပြရာဘက်</strong> (လည်ပတ်မှုဝင်ရိုးတစ်လျှောက်) သည် $\vec{\omega}$ ၏ ဦးတည်ရာ ဖြစ်ပါတယ်။</li>
-                                    <li><strong>Speeding up (အရှိန်တက်လျှင်):</strong> $\vec{\alpha}$ နှင့် $\vec{\omega}$ ဦးတည်ရာ <strong>တူညီ</strong> ပါတယ်။</li>
-                                    <li><strong>Slowing down (အရှိန်လျော့လျှင်):</strong> $\vec{\alpha}$ နှင့် $\vec{\omega}$ ဦးတည်ရာ <strong>ဆန့်ကျင်ဘက်</strong> ဖြစ်ပါတယ်။</li>
-                                </ul>
+                            <div class="p-4 rounded-2xl bg-sky-50/60 border border-sky-200">
+                                <div class="font-bold text-sky-950">2. Centrifugal Pump (ဗဟိုခွာရေစုပ်စက်)</div>
+                                <p class="text-xs sm:text-sm text-slate-700 mt-1">လည်ပတ်နေသော Impeller ဒလက်များဖြင့် အရည်ကို centrifugal force သုံး၍ တွန်းထုတ်ပြီး စက်မှုစွမ်းအင် (mechanical energy) မှ ဖိအားစွမ်းအင် (hydraulic pressure energy) သို့ ပြောင်းလဲပေးသည်။</p>
                             </div>
-                        </div>
-
-                        <!-- SVG Diagram -->
-                        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
-                            <div class="text-xs font-bold text-slate-600 uppercase tracking-wider mb-2">ပုံပြကားချပ် — အချင်းဝက် ($r$) အလိုက် ထိမျဉ်းအလျင် ($v = r\omega$) နှင့် ထောင့်အရွေ့ ($s = r\theta$)</div>
-                            <svg viewBox="0 0 680 185" class="w-full max-w-2xl mx-auto h-auto">
-                                <circle cx="170" cy="95" r="72" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
-                                <circle cx="170" cy="95" r="36" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
-                                <circle cx="170" cy="95" r="4" fill="#0f172a"/>
-                                <line x1="170" y1="95" x2="242" y2="95" stroke="#0f172a" stroke-width="2"/>
-                                <circle cx="206" cy="95" r="4.5" fill="#f43f5e"/>
-                                <circle cx="242" cy="95" r="4.5" fill="#0284c7"/>
-                                <line x1="206" y1="95" x2="206" y2="55" stroke="#10b981" stroke-width="2.5"/>
-                                <polygon points="202,57 206,49 210,57" fill="#10b981"/>
-                                <line x1="242" y1="95" x2="242" y2="22" stroke="#10b981" stroke-width="2.5"/>
-                                <polygon points="238,24 242,16 246,24" fill="#10b981"/>
-                                <text x="193" y="65" font-size="11" font-weight="bold" fill="#047857">v₁ = r₁ω</text>
-                                <text x="250" y="45" font-size="11" font-weight="bold" fill="#047857">v₂ = r₂ω (2×)</text>
-
-                                <rect x="330" y="25" width="330" height="62" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-                                <text x="495" y="48" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">Speeding Up: ω⃗ နှင့် α⃗ ဦးတည်ရာ တူညီသည်</text>
-                                <text x="495" y="68" text-anchor="middle" font-size="11" fill="#047857">CCW လည်၍ အရှိန်မြန်လာလျှင် ω⃗ (↑) နှင့် α⃗ (↑)</text>
-
-                                <rect x="330" y="102" width="330" height="62" rx="12" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.8"/>
-                                <text x="495" y="125" text-anchor="middle" font-size="12" font-weight="bold" fill="#9f1239">Slowing Down: ω⃗ နှင့် α⃗ ဆန့်ကျင်ဘက် ဖြစ်သည်</text>
-                                <text x="495" y="145" text-anchor="middle" font-size="11" fill="#be123c">CCW လည်၍ ဘရိတ်အုပ်လျှင် ω⃗ (↑) နှင့် α⃗ (↓)</text>
-                            </svg>
+                            <div class="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
+                                <div class="font-bold text-emerald-950">3. Washing Machine (အဝတ်လျှော်စက် Spin Dryer)</div>
+                                <p class="text-xs sm:text-sm text-slate-700 mt-1">အဝတ်လျှော်ပြီးနောက် စည်ပိုင်း (drum) ကို အရှိန်ပြင်းစွာ လှည့်ပတ်ပေးခြင်းဖြင့် အဝတ်အတွင်းရှိ ရေများကို အပေါက်ငယ်များမှတစ်ဆင့် အပြင်သို့ လွင့်ထွက်ခြောက်သွေ့စေသည်။</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+                                <div class="font-bold text-amber-950">4. Centrifugal Governor (အင်ဂျင်အမြန်နှုန်းထိန်းကိရိယာ)</div>
+                                <p class="text-xs sm:text-sm text-slate-700 mt-1">အင်ဂျင်လည်ပတ်နှုန်း မြင့်တက်လာသောအခါ ဝင်ရိုးတစ်ဖက်တစ်ချက်ရှိ သတ္တုလုံး (fly-balls) နှစ်လုံး အပြင်ဘက်သို့ ကားထွက်သွားပြီး throttle valve ကို ထိန်းညှိပေးခြင်းဖြင့် စက်၏ အမြန်နှုန်းကို ပုံမှန်ဖြစ်အောင် ထိန်းပေးသည်။</p>
+                            </div>
                         </div>
                     </div>
                 `,
-                onMount: () => setupSim2()
-            },
-
-            '1.3': {
-                badge: 'Article 1.3',
-                title: '1.3 Centripetal Acceleration',
-                subtitle: 'ဗဟိုချဉ်းအရှိန်နှင့် မညီညာသော စက်ဝိုင်းပတ်ရွေ့လျားမှု ရလဒ်အရှိန် (3D Acceleration Vectors)',
-                html: `
-                    <!-- Interactive 3D Lab 1.3 -->
-                    <div class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                            <div>
-                                <span class="text-xs font-bold uppercase tracking-wider text-rose-600">Interactive 3D Lab 1.3</span>
-                                <h3 class="text-lg font-bold text-slate-900">Centripetal ($\vec{a}_c$), Tangential ($\vec{a}_T$) & Resultant ($\vec{a}$) Vectors</h3>
-                            </div>
-                            <div class="flex gap-1.5 bg-slate-100 p-1 rounded-xl">
-                                <button id="sim3-uniform-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white transition">Uniform ($a_T = 0$)</button>
-                                <button id="sim3-nonuniform-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-600 text-white transition">Nonuniform ($a_T \neq 0$)</button>
-                            </div>
-                        </div>
-
-                        <div id="viewer-1-3" class="canvas-container"></div>
-
-                        <!-- Controls -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-900 p-4 rounded-2xl border border-slate-800">
-                            <div>
-                                <div class="flex justify-between text-xs text-slate-300 mb-1">
-                                    <label for="sim3-ac-slider">Centripetal Accel ($a_c = v^2/r$):</label>
-                                    <span id="sim3-ac-label" class="font-mono text-sky-400">4.0 m/s²</span>
-                                </div>
-                                <input id="sim3-ac-slider" type="range" min="1.0" max="8.0" step="0.5" value="4.0" class="w-full accent-sky-500 cursor-pointer">
-                            </div>
-                            <div>
-                                <div class="flex justify-between text-xs text-slate-300 mb-1">
-                                    <label for="sim3-at-slider">Tangential Accel ($a_T = r\alpha$):</label>
-                                    <span id="sim3-at-label" class="font-mono text-amber-400">3.0 m/s²</span>
-                                </div>
-                                <input id="sim3-at-slider" type="range" min="0.0" max="6.0" step="0.5" value="3.0" class="w-full accent-amber-500 cursor-pointer">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Explanations, Erratum & Vector Triangle SVG -->
-                    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
-                        <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2.5">
-                            <span class="w-8 h-8 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-sm font-bold">1.3</span>
-                            Uniform နှင့် Nonuniform Circular Motion နှိုင်းယှဉ်ချက်
-                        </h3>
-
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 myanmar-text">
-                            <div class="p-5 rounded-2xl bg-sky-50/70 border border-sky-200 space-y-3">
-                                <h4 class="font-bold text-slate-900 text-base sm:text-lg">
-                                    1. Uniform Circular Motion & $\vec{a}_c$
-                                </h4>
-                                <p class="text-sm text-slate-700">
-                                    စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း <strong>ကိန်းသေအမြန်နှုန်း (constant speed, $v$)</strong> ဖြင့် ရွေ့လျားနေခြင်း ဖြစ်ပါတယ်။ အမြန်နှုန်းပမာဏ မပြောင်းသော်လည်း <strong>ဦးတည်ရာ (direction)</strong> အဆက်မပြတ် ပြောင်းလဲနေသောကြောင့် ဗဟိုချက် (centre) ဆီသို့ ဦးတည်သော <strong>Centripetal Acceleration ($\vec{a}_c$)</strong> ဖြစ်ပေါ်ပါတယ်။
-                                </p>
-                                <div class="bg-white p-3.5 rounded-xl border border-sky-200 text-center">
-                                    $$a_c = \frac{v^2}{r} = r\omega^2$$
-                                    <span class="text-xs text-slate-500 block mt-1">$\vec{a}_c$ သည် $\vec{v}$ နှင့် အမှတ်တိုင်းတွင် ထောင့်မှန် ($90^\circ$) ကျနေပါတယ်။</span>
-                                </div>
-                            </div>
-
-                            <div class="p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-3">
-                                <h4 class="font-bold text-slate-900 text-base sm:text-lg">
-                                    2. Nonuniform Circular Motion & $\vec{a}$
-                                </h4>
-                                <p class="text-sm text-slate-700">
-                                    စက်ဝိုင်းပတ်လမ်းကြောင်းအတိုင်း ရွေ့လျားနေစဉ် <strong>အမြန်နှုန်းပမာဏ (speed) ပါ ပြောင်းလဲနေပါက</strong> ဗဟိုချဉ်းအရှိန် ($\vec{a}_c$) အပြင် ထိမျဉ်းအရှိန် ($\vec{a}_T$) ပါ တစ်ပြိုင်နက် ရှိနေပါတယ်။ ထိုထောင့်မှန်ကျ vector နှစ်ခု၏ ပေါင်းလဒ်မှာ <strong>Resultant Acceleration ($\vec{a}$)</strong> ဖြစ်ပါတယ်။
-                                </p>
-                                <div class="bg-white p-3.5 rounded-xl border border-rose-200 text-center">
-                                    $$a = \sqrt{a_c^2 + a_T^2} \quad , \quad \tan \phi = \frac{a_T}{a_c}$$
-                                    <span class="text-xs text-slate-500 block mt-1">$\phi$ သည် $\vec{a}$ နှင့် $\vec{a}_c$ (radius) ကြားရှိ ထောင့်ဖြစ်သည်။</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Important Erratum Callout -->
-                        <div class="p-4 rounded-2xl bg-amber-50 border-l-4 border-amber-500 flex items-start gap-3 myanmar-text">
-                            <svg class="w-6 h-6 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-                            </svg>
-                            <div class="text-xs sm:text-sm text-amber-950">
-                                <span class="font-bold">အရေးကြီး မှတ်သားရန် (Formula Sheet Erratum):</span>
-                                ပူးတွဲပါ Formula စာရွက် စာမျက်နှာ ၁၊ အမှတ်စဉ် ၆ တွင် $\tan \phi = \frac{v^2}{rg}$ ဟု ပုံနှိပ်မှားယွင်းနေပါသဖြင့် <strong>$\tan \phi = \frac{a_T}{a_c}$</strong> ဟု ပြင်ဆင်မှတ်သားထားရန် လိုအပ်ပါသည်။
-                            </div>
-                        </div>
-
-                        <!-- Vector Right-Triangle SVG -->
-                        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
-                            <div class="text-xs font-bold text-slate-600 uppercase tracking-wider mb-2">ပုံပြကားချပ် — ထောင့်မှန်တြိဂံသဘောဖြင့် Resultant Acceleration ($\vec{a}$) ရှာဖွေပုံ</div>
-                            <svg viewBox="0 0 560 175" class="w-full max-w-xl mx-auto h-auto">
-                                <line x1="250" y1="135" x2="90" y2="135" stroke="#0284c7" stroke-width="3"/>
-                                <polygon points="94,130 84,135 94,140" fill="#0284c7"/>
-                                <text x="165" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#0369a1">ac (Centripetal — ဗဟိုသို့)</text>
-
-                                <line x1="250" y1="135" x2="250" y2="35" stroke="#d97706" stroke-width="3"/>
-                                <polygon points="245,39 250,29 255,39" fill="#d97706"/>
-                                <text x="262" y="88" font-size="12" font-weight="bold" fill="#b45309">aT (Tangential)</text>
-
-                                <line x1="90" y1="135" x2="250" y2="135" stroke="none"/>
-                                <line x1="250" y1="135" x2="90" y2="35" stroke="#e11d48" stroke-width="3"/>
-                                <polygon points="96,34 84,31 91,42" fill="#e11d48"/>
-                                <line x1="90" y1="135" x2="90" y2="35" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3"/>
-                                <line x1="250" y1="35" x2="90" y2="35" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4 3"/>
-
-                                <circle cx="250" cy="135" r="5" fill="#0f172a"/>
-                                <text x="205" y="126" font-size="12" font-weight="bold" fill="#4f46e5">φ</text>
-                                <text x="155" y="72" font-size="12" font-weight="bold" fill="#be123c" transform="rotate(32 155 72)">a = √(ac² + aT²)</text>
-
-                                <rect x="355" y="38" width="190" height="96" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-                                <text x="450" y="64" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e293b">Pythagoras Theorem</text>
-                                <text x="450" y="88" text-anchor="middle" font-size="12" font-weight="bold" fill="#e11d48">a = √(ac² + aT²)</text>
-                                <text x="450" y="112" text-anchor="middle" font-size="12" font-weight="bold" fill="#4f46e5">tan φ = aT / ac</text>
-                            </svg>
-                        </div>
-                    </div>
-                `,
-                onMount: () => setupSim3()
+                onMount: () => setupSim2_2()
             },
 
             'worked': {
-                badge: 'Kinematics Solver, Exam Q&A & Quiz',
-                title: 'Rotational Kinematics တွက်ချက်စက်၊ စာမေးပွဲပုစ္ဆာများနှင့် Self-Check Quiz',
-                subtitle: 'ကိန်းသေ ထောင့်ပြောင်းနှုန်းအရှိန် တွက်ချက်စက်၊ အဆင့်ဆင့်တွက်နည်းများနှင့် နားလည်မှုစစ်ဆေးရန် မေးခွန်းများ',
+                badge: 'Circular Force Solver, Exam Q&A & Quiz',
+                title: 'Circular Motion တွက်ချက်စက်၊ စာမေးပွဲပုစ္ဆာများနှင့် Self-Check Quiz',
+                subtitle: 'Centripetal Force, Safe Banking Angle နှင့် Vertical Circle Tension တွက်ချက်စက် + စာမေးပွဲပုစ္ဆာအဖြေများ',
                 html: `
-                    <!-- Interactive Rotational Kinematics Calculator -->
+                    <!-- Interactive Circular Force & Banking Calculator -->
                     <div class="formula-card rounded-3xl p-6 sm:p-8 text-white shadow-xl space-y-5">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                            <h3 class="text-lg sm:text-xl font-bold text-amber-300">🧮 Interactive Rotational Kinematics & Acceleration Solver</h3>
-                            <span class="text-xs text-slate-300">တန်ဖိုးများ ပြောင်းလဲထည့်သွင်း၍ ချက်ချင်းတွက်ချက်ပါ</span>
+                            <h3 class="text-lg sm:text-xl font-bold text-amber-300">🧮 Interactive Circular Force, Banking & Vertical Circle Solver</h3>
+                            <span class="text-xs text-slate-300">Mass, Radius, Speed တန်ဖိုးများ ပြောင်းလဲတွက်ချက်ပါ</span>
                         </div>
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
                             <div>
-                                <label class="block text-slate-300 mb-1">Initial $\omega_0$ (rad/s)</label>
-                                <input id="calc-w0" type="number" step="0.5" value="2" oninput="runKinematicsSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
-                            </div>
-                            <div>
-                                <label class="block text-slate-300 mb-1">Angular Accel $\alpha$ (rad/s²)</label>
-                                <input id="calc-alpha" type="number" step="0.5" value="3" oninput="runKinematicsSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
-                            </div>
-                            <div>
-                                <label class="block text-slate-300 mb-1">Time $t$ (s)</label>
-                                <input id="calc-t" type="number" step="0.5" min="0" value="4" oninput="runKinematicsSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
+                                <label class="block text-slate-300 mb-1">Mass $m$ (kg)</label>
+                                <input id="calc-m" type="number" step="0.5" min="0.1" value="2" oninput="runCircularForceSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
                             </div>
                             <div>
                                 <label class="block text-slate-300 mb-1">Radius $r$ (m)</label>
-                                <input id="calc-r" type="number" step="0.1" min="0.05" value="0.5" oninput="runKinematicsSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
+                                <input id="calc-r" type="number" step="0.1" min="0.1" value="1.5" oninput="runCircularForceSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
+                            </div>
+                            <div>
+                                <label class="block text-slate-300 mb-1">Speed $v$ (m/s)</label>
+                                <input id="calc-v" type="number" step="0.5" min="0" value="6" oninput="runCircularForceSolver()" class="w-full px-3 py-2.5 rounded-xl bg-slate-800 border border-white/20 text-white font-mono font-bold">
                             </div>
                         </div>
                         <div id="calc-output"></div>
@@ -1663,24 +1585,33 @@
                     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-4 text-xs sm:text-sm myanmar-text">
                         <h3 class="text-xl font-bold text-slate-900">✍️ စာမေးပွဲတွင် မေးလေ့ရှိသော ပုစ္ဆာနှင့် အဖြေများ (Worked Examples)</h3>
 
-                        <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200 space-y-2">
-                            <div class="font-bold text-indigo-950">Problem 1: A wheel starts from rest and accelerates uniformly at $4\text{ rad s}^{-2}$ for $5\text{ s}$. Find (a) its final angular velocity, and (b) the number of revolutions made during this time.</div>
+                        <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
+                            <div class="font-bold text-emerald-950">Problem 1 (Banking of Roads): What is the banking angle for an expressway off-ramp curve of radius $50\text{ m}$ at a limiting speed of $50\text{ km h}^{-1}$? ($g = 9.8\text{ m s}^{-2}$)</div>
                             <div class="bg-slate-900 text-amber-200 p-4 rounded-xl font-mono text-xs space-y-1.5">
-                                <div>Given: ω₀ = 0 rad/s,  α = 4 rad s⁻²,  t = 5 s</div>
-                                <div>(a) ω = ω₀ + αt = 0 + (4 × 5) = 20 rad s⁻¹</div>
-                                <div>(b) θ = ω₀t + ½αt² = 0 + ½(4)(5)² = 50 rad</div>
-                                <div>    Number of revolutions = θ / (2π) = 50 / (2 × 3.142) = 7.96 rev</div>
+                                <div>Given: r = 50 m,  v = 50 km h⁻¹ = 50 × (1000 / 3600) = 13.89 m s⁻¹</div>
+                                <div>Formula: tan θ = v² / (rg)</div>
+                                <div>         tan θ = (13.89)² / (50 × 9.8) = 192.93 / 490 = 0.3937</div>
+                                <div>         θ = tan⁻¹(0.3937) = 21.49° (or 21° 29')</div>
                             </div>
                         </div>
 
                         <div class="p-5 rounded-2xl bg-rose-50/70 border border-rose-200 space-y-2">
-                            <div class="font-bold text-rose-950">Problem 2: A point on the rim of a wheel of radius $0.4\text{ m}$ has an angular velocity of $5\text{ rad s}^{-1}$ and an angular acceleration of $6\text{ rad s}^{-2}$. Find the magnitude and direction of its resultant acceleration.</div>
+                            <div class="font-bold text-rose-950">Problem 2 (Vertical Circle): A $0.15\text{ kg}$ ball on the end of a $1.1\text{ m}$ long cord is swung in a vertical circle. Find (i) the minimum speed at the top of its arc, and (ii) the tension at the bottom if moving at twice the minimum speed.</div>
                             <div class="bg-slate-900 text-amber-200 p-4 rounded-xl font-mono text-xs space-y-1.5">
-                                <div>Given: r = 0.4 m,  ω = 5 rad s⁻¹,  α = 6 rad s⁻²</div>
-                                <div>• Centripetal acceleration: ac = rω² = 0.4 × (5)² = 10.0 m s⁻²</div>
-                                <div>• Tangential acceleration:  aT = rα  = 0.4 × 6    = 2.4 m s⁻²</div>
-                                <div>• Resultant acceleration:   a = √(ac² + aT²) = √(10² + 2.4²) = √105.76 = 10.28 m s⁻²</div>
-                                <div>• Direction with radius:    tan φ = aT / ac = 2.4 / 10 = 0.24  ⇒  φ = 13.5°</div>
+                                <div>Given: m = 0.15 kg,  r = 1.1 m,  g = 9.8 m s⁻²</div>
+                                <div>(i) At the top, Fc = T + mg. For minimum speed, T = 0 ⇒ mv_min² / r = mg</div>
+                                <div>    v_min = √(rg) = √(1.1 × 9.8) = 3.283 m s⁻¹</div>
+                                <div>(ii) At the bottom, v₂ = 2 × 3.283 = 6.566 m s⁻¹</div>
+                                <div>     T = Fc + mg = m(v₂² / r + g) = 0.15 × (6.566² / 1.1 + 9.8) = 7.35 N</div>
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-indigo-50/70 border border-indigo-200 space-y-2">
+                            <div class="font-bold text-indigo-950">Problem 3 (Breaking Strength): An $8.3\text{ kg}$ mass is attached to a string with a breaking strength of $1500\text{ N}$ and whirled in a horizontal circle of radius $80\text{ cm}$. What maximum speed can it have?</div>
+                            <div class="bg-slate-900 text-amber-200 p-4 rounded-xl font-mono text-xs space-y-1.5">
+                                <div>Given: m = 8.3 kg,  r = 80 cm = 0.8 m,  T_max = 1500 N</div>
+                                <div>Fc = T_max  ⇒  m v_max² / r = T_max</div>
+                                <div>v_max = √(r T_max / m) = √(0.8 × 1500 / 8.3) = 12.02 m s⁻¹</div>
                             </div>
                         </div>
                     </div>
@@ -1689,14 +1620,14 @@
                     <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-4">
                         <div>
                             <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Self-Check Quiz</span>
-                            <h3 class="text-xl font-bold text-slate-900">Chapter 1 Quick Quiz (နားလည်မှု စစ်ဆေးရန် မေးခွန်းများ)</h3>
+                            <h3 class="text-xl font-bold text-slate-900">Chapter 2 Quick Quiz (နားလည်မှု စစ်ဆေးရန် မေးခွန်းများ)</h3>
                             <p class="text-xs sm:text-sm text-slate-600 mt-1">အဖြေတစ်ခုချင်းစီကို နှိပ်၍ ချက်ချင်း စစ်ဆေးနိုင်ပါသည်။</p>
                         </div>
                         <div id="quiz-container" class="space-y-4"></div>
                     </div>
                 `,
                 onMount: () => {
-                    runKinematicsSolver();
+                    runCircularForceSolver();
                     initQuiz();
                 }
             }
@@ -1734,10 +1665,18 @@
             }
 
             const container = document.getElementById('content-container');
-            const ids = ['overview', '1.1', '1.2', '1.3', 'worked'];
+            const ids = ['overview', '2.1', 'banking', '2.2', 'worked'];
             const idx = ids.indexOf(id);
             const prevId = idx > 0 ? ids[idx - 1] : null;
             const nextId = idx < ids.length - 1 ? ids[idx + 1] : null;
+
+            const labelMap = {
+                'overview': 'Formula Table',
+                '2.1': 'Article 2.1',
+                'banking': 'Banking & Vertical',
+                '2.2': 'Article 2.2',
+                'worked': 'Solver & Q&A'
+            };
 
             container.innerHTML = `
                 <div class="border-b border-slate-200 pb-5">
@@ -1753,17 +1692,21 @@
                 <div class="pt-4 pb-8 flex items-center justify-between gap-4 border-t border-slate-200">
                     ${prevId ? `
                         <button onclick="selectArticle('${prevId}')" class="px-4 py-3 rounded-2xl bg-white border border-slate-200 hover:border-indigo-300 hover:bg-indigo-50 text-slate-700 text-xs sm:text-sm font-semibold transition flex items-center gap-2 shadow-xs">
-                            <span>←</span> ယခင်အပိုင်း (${prevId === 'overview' ? 'Formula Table' : prevId})
+                            <span>←</span> ယခင်အပိုင်း (${labelMap[prevId]})
                         </button>
-                    ` : '<div></div>'}
+                    ` : `
+                        <a href="chapter1.html" class="px-4 py-3 rounded-2xl bg-white border border-slate-200 hover:border-indigo-300 hover:bg-indigo-50 text-slate-700 text-xs sm:text-sm font-semibold transition flex items-center gap-2 shadow-xs">
+                            <span>←</span> Chapter 1 သို့ ပြန်သွားရန်
+                        </a>
+                    `}
 
                     ${nextId ? `
                         <button onclick="selectArticle('${nextId}')" class="px-5 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition flex items-center gap-2 shadow-sm">
-                            နောက်တစ်ပိုင်း (${nextId === 'worked' ? 'Solver & Q&A' : nextId}) <span>→</span>
+                            နောက်တစ်ပိုင်း (${labelMap[nextId]}) <span>→</span>
                         </button>
                     ` : `
-                        <a href="chapter2.html" class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition flex items-center gap-2 shadow-sm">
-                            Chapter 2 သို့ ဆက်သွားရန် <span>→</span>
+                        <a href="chapter3.html" class="px-5 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition flex items-center gap-2 shadow-sm">
+                            Chapter 3 သို့ ဆက်သွားရန် <span>→</span>
                         </a>
                     `}
                 </div>
